@@ -8,3 +8,5 @@ build/
 venv/
 *.egg
 .eggs/
+node_modules/
+subtitles/
