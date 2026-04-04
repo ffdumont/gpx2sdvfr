@@ -10,8 +10,10 @@ Simule la connexion d'un simulateur de vol (Microsoft Flight Simulator via SDVfr
 
 - Lecture de fichiers GPX standard ou enrichis SDVFR (vitesse, cap, magvar)
 - Envoi UDP broadcast ou unicast sur le port 49002
-- Carte OpenStreetMap avec trace, marqueurs DEP/ARR et position courante
-- Controle du replay : demarrer, pause, redemarrer
+- Carte 2D fond gris (CartoDB Positron) avec overlay aeronautique OpenAIP
+- Vue profil vertical (distance en NM / altitude en ft) avec relief au sol
+- Navigation interactive : clic sur la carte, le profil ou le slider pour positionner la lecture
+- Controle du replay : demarrer, pause, redemarrer, seek
 - Vitesse de replay configurable (x1, x2, x10, x20...)
 - Frequence d'envoi configurable
 - Mode boucle
@@ -36,6 +38,9 @@ python gpx2sdvfr.py trace.gpx --ip 192.168.0.8
 # Replay accelere x20
 python gpx2sdvfr.py trace.gpx --speed 20
 
+# Desactiver l'overlay OpenAIP
+python gpx2sdvfr.py trace.gpx --openaip-key ""
+
 # Toutes les options
 python gpx2sdvfr.py trace.gpx --ip 192.168.0.8 --port 49002 --hz 10 --speed 5 --loop
 ```
@@ -50,6 +55,7 @@ python gpx2sdvfr.py trace.gpx --ip 192.168.0.8 --port 49002 --hz 10 --speed 5 --
 | `--hz` | 10 | Frequence d'envoi (Hz) |
 | `--speed` | 1.0 | Facteur de vitesse |
 | `--loop` | off | Boucler indefiniment |
+| `--openaip-key` | *(cle demo)* | Cle API OpenAIP (vide = desactiver) |
 
 ## Protocole
 
