@@ -1,0 +1,4379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="SkyDreamSoft" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>2025-09-19 LFXU - LES MUREAUX (08:59) LFFU - CHATEAUNEUF SUR CHER (10:51)</name>
+    <time/>
+  </metadata>
+  <trk>
+    <trkseg>
+      <trkpt lat="48.997790627227" lon="1.9311753194797">
+        <ele>28</ele>
+        <time>2025-09-19T08:59:11+00:00</time>
+        <magvar>1.74</magvar>
+        <name>Point #1</name>
+        <desc>{"spd":1.71,"crs":29,"alt":28,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.998088897252" lon="1.9310892373341">
+        <ele>27</ele>
+        <time>2025-09-19T08:59:23+00:00</time>
+        <magvar>1.74</magvar>
+        <name>Point #2</name>
+        <desc>{"spd":3.96,"crs":353,"alt":27,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.998375223064" lon="1.9311014749128">
+        <ele>27</ele>
+        <time>2025-09-19T08:59:31+00:00</time>
+        <magvar>1.74</magvar>
+        <name>Point #3</name>
+        <desc>{"spd":3.95,"crs":10,"alt":27,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.99867072706" lon="1.9311096891779">
+        <ele>26</ele>
+        <time>2025-09-19T08:59:41+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #4</name>
+        <desc>{"spd":3.18,"crs":353,"alt":26,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.998821727046" lon="1.9307312462497">
+        <ele>26</ele>
+        <time>2025-09-19T08:59:52+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #5</name>
+        <desc>{"spd":4.24,"crs":272,"alt":26,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.998864265204" lon="1.9303107261676">
+        <ele>26</ele>
+        <time>2025-09-19T08:59:59+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #6</name>
+        <desc>{"spd":4.41,"crs":283,"alt":26,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.998995567718" lon="1.9299465324748">
+        <ele>26</ele>
+        <time>2025-09-19T09:04:15+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #7</name>
+        <desc>{"spd":1.62,"crs":337,"alt":26,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.999056629882" lon="1.9294968433696">
+        <ele>25</ele>
+        <time>2025-09-19T09:04:25+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #8</name>
+        <desc>{"spd":4.58,"crs":278,"alt":25,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.999252850235" lon="1.9292083382624">
+        <ele>25</ele>
+        <time>2025-09-19T09:04:33+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #9</name>
+        <desc>{"spd":4.23,"crs":12,"alt":25,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.999456572392" lon="1.9295230787265">
+        <ele>25</ele>
+        <time>2025-09-19T09:04:42+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #10</name>
+        <desc>{"spd":3.59,"crs":88,"alt":25,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.999420655937" lon="1.9299925491232">
+        <ele>26</ele>
+        <time>2025-09-19T09:05:20+00:00</time>
+        <magvar>1.75</magvar>
+        <name>Point #11</name>
+        <desc>{"spd":7.41,"crs":98,"alt":26,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.998762341262" lon="1.9368736725319">
+        <ele>50</ele>
+        <time>2025-09-19T09:05:43+00:00</time>
+        <magvar>1.7</magvar>
+        <name>Point #12</name>
+        <desc>{"spd":29.39,"crs":99,"alt":50,"ele":31}</desc>
+      </trkpt>
+      <trkpt lat="48.998274346859" lon="1.9411588367093">
+        <ele>82</ele>
+        <time>2025-09-19T09:05:54+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #13</name>
+        <desc>{"spd":29.09,"crs":101,"alt":82,"ele":29}</desc>
+      </trkpt>
+      <trkpt lat="48.997819125698" lon="1.94582805969">
+        <ele>113</ele>
+        <time>2025-09-19T09:06:06+00:00</time>
+        <magvar>1.57</magvar>
+        <name>Point #14</name>
+        <desc>{"spd":28.38,"crs":97,"alt":113,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.997247898997" lon="1.9527233485151">
+        <ele>146</ele>
+        <time>2025-09-19T09:06:23+00:00</time>
+        <magvar>1.51</magvar>
+        <name>Point #15</name>
+        <desc>{"spd":34.06,"crs":96,"alt":146,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.996819332288" lon="1.9578243233282">
+        <ele>178</ele>
+        <time>2025-09-19T09:06:34+00:00</time>
+        <magvar>1.45</magvar>
+        <name>Point #16</name>
+        <desc>{"spd":33.65,"crs":97,"alt":178,"ele":28}</desc>
+      </trkpt>
+      <trkpt lat="48.996504633733" lon="1.9608351867664">
+        <ele>211</ele>
+        <time>2025-09-19T09:06:41+00:00</time>
+        <magvar>1.39</magvar>
+        <name>Point #17</name>
+        <desc>{"spd":30.18,"crs":100,"alt":211,"ele":27}</desc>
+      </trkpt>
+      <trkpt lat="48.995916559407" lon="1.9653801061231">
+        <ele>238</ele>
+        <time>2025-09-19T09:06:52+00:00</time>
+        <magvar>1.34</magvar>
+        <name>Point #18</name>
+        <desc>{"spd":31.71,"crs":106,"alt":238,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.995463014626" lon="1.9674422219414">
+        <ele>255</ele>
+        <time>2025-09-19T09:06:57+00:00</time>
+        <magvar>1.31</magvar>
+        <name>Point #19</name>
+        <desc>{"spd":31.67,"crs":112,"alt":255,"ele":17}</desc>
+      </trkpt>
+      <trkpt lat="48.994563007773" lon="1.9705357309449">
+        <ele>286</ele>
+        <time>2025-09-19T09:07:05+00:00</time>
+        <magvar>1.25</magvar>
+        <name>Point #20</name>
+        <desc>{"spd":30.8,"crs":114,"alt":286,"ele":17}</desc>
+      </trkpt>
+      <trkpt lat="48.993149776989" lon="1.9750124216098">
+        <ele>302</ele>
+        <time>2025-09-19T09:07:16+00:00</time>
+        <magvar>1.22</magvar>
+        <name>Point #21</name>
+        <desc>{"spd":34.62,"crs":121,"alt":302,"ele":22}</desc>
+      </trkpt>
+      <trkpt lat="48.992267372132" lon="1.9770114216972">
+        <ele>310</ele>
+        <time>2025-09-19T09:07:21+00:00</time>
+        <magvar>1.21</magvar>
+        <name>Point #22</name>
+        <desc>{"spd":35.6,"crs":127,"alt":310,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.991418578708" lon="1.9785139616597">
+        <ele>317</ele>
+        <time>2025-09-19T09:07:25+00:00</time>
+        <magvar>1.19</magvar>
+        <name>Point #23</name>
+        <desc>{"spd":36.24,"crs":134,"alt":317,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.988024746113" lon="1.9836276769657">
+        <ele>348</ele>
+        <time>2025-09-19T09:07:39+00:00</time>
+        <magvar>1.14</magvar>
+        <name>Point #24</name>
+        <desc>{"spd":38.89,"crs":131,"alt":348,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.985076705039" lon="1.9889654405434">
+        <ele>376</ele>
+        <time>2025-09-19T09:07:52+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #25</name>
+        <desc>{"spd":39.39,"crs":132,"alt":376,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.983831992418" lon="1.9908491056431">
+        <ele>389</ele>
+        <time>2025-09-19T09:07:57+00:00</time>
+        <magvar>1.07</magvar>
+        <name>Point #26</name>
+        <desc>{"spd":38.86,"crs":137,"alt":389,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.982500569009" lon="1.9925446808357">
+        <ele>401</ele>
+        <time>2025-09-19T09:08:02+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #27</name>
+        <desc>{"spd":38.52,"crs":143,"alt":401,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.981655798898" lon="1.9934234395642">
+        <ele>406</ele>
+        <time>2025-09-19T09:08:05+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #28</name>
+        <desc>{"spd":38.03,"crs":149,"alt":406,"ele":20}</desc>
+      </trkpt>
+      <trkpt lat="48.980753696569" lon="1.9941456243414">
+        <ele>411</ele>
+        <time>2025-09-19T09:08:08+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #29</name>
+        <desc>{"spd":37.48,"crs":156,"alt":411,"ele":22}</desc>
+      </trkpt>
+      <trkpt lat="48.979822592855" lon="1.9946660567094">
+        <ele>417</ele>
+        <time>2025-09-19T09:08:11+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #30</name>
+        <desc>{"spd":36.9,"crs":163,"alt":417,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.976593255111" lon="1.9958215020616">
+        <ele>429</ele>
+        <time>2025-09-19T09:08:21+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #31</name>
+        <desc>{"spd":37.48,"crs":168,"alt":429,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.974266815976" lon="1.9964103307594">
+        <ele>440</ele>
+        <time>2025-09-19T09:08:28+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #32</name>
+        <desc>{"spd":37.3,"crs":174,"alt":440,"ele":17}</desc>
+      </trkpt>
+      <trkpt lat="48.972940547437" lon="1.9965208042432">
+        <ele>449</ele>
+        <time>2025-09-19T09:08:32+00:00</time>
+        <magvar>0.96</magvar>
+        <name>Point #33</name>
+        <desc>{"spd":36.95,"crs":180,"alt":449,"ele":22}</desc>
+      </trkpt>
+      <trkpt lat="48.971945531712" lon="1.9964520726372">
+        <ele>454</ele>
+        <time>2025-09-19T09:08:35+00:00</time>
+        <magvar>0.95</magvar>
+        <name>Point #34</name>
+        <desc>{"spd":36.84,"crs":185,"alt":454,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.970641684764" lon="1.9961574487407">
+        <ele>463</ele>
+        <time>2025-09-19T09:08:39+00:00</time>
+        <magvar>0.94</magvar>
+        <name>Point #35</name>
+        <desc>{"spd":36.69,"crs":191,"alt":463,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.967855707788" lon="1.9951556436736">
+        <ele>435</ele>
+        <time>2025-09-19T09:08:47+00:00</time>
+        <magvar>0.99</magvar>
+        <name>Point #36</name>
+        <desc>{"spd":44.48,"crs":197,"alt":435,"ele":21}</desc>
+      </trkpt>
+      <trkpt lat="48.966714092576" lon="1.9945337902773">
+        <ele>431</ele>
+        <time>2025-09-19T09:08:50+00:00</time>
+        <magvar>0.99</magvar>
+        <name>Point #37</name>
+        <desc>{"spd":45.52,"crs":203,"alt":431,"ele":24}</desc>
+      </trkpt>
+      <trkpt lat="48.965606130705" lon="1.9937270320971">
+        <ele>433</ele>
+        <time>2025-09-19T09:08:53+00:00</time>
+        <magvar>0.99</magvar>
+        <name>Point #38</name>
+        <desc>{"spd":45.66,"crs":209,"alt":433,"ele":41}</desc>
+      </trkpt>
+      <trkpt lat="48.964232881599" lon="1.9924181140978">
+        <ele>439</ele>
+        <time>2025-09-19T09:08:57+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #39</name>
+        <desc>{"spd":44.86,"crs":215,"alt":439,"ele":41}</desc>
+      </trkpt>
+      <trkpt lat="48.960821782284" lon="1.9882204569895">
+        <ele>447</ele>
+        <time>2025-09-19T09:09:08+00:00</time>
+        <magvar>0.96</magvar>
+        <name>Point #40</name>
+        <desc>{"spd":44.05,"crs":220,"alt":447,"ele":64}</desc>
+      </trkpt>
+      <trkpt lat="48.957530460366" lon="1.9837867654878">
+        <ele>446</ele>
+        <time>2025-09-19T09:09:19+00:00</time>
+        <magvar>0.96</magvar>
+        <name>Point #41</name>
+        <desc>{"spd":45.18,"crs":226,"alt":446,"ele":74}</desc>
+      </trkpt>
+      <trkpt lat="48.954088431829" lon="1.9786220882106">
+        <ele>446</ele>
+        <time>2025-09-19T09:09:31+00:00</time>
+        <magvar>0.96</magvar>
+        <name>Point #42</name>
+        <desc>{"spd":45.46,"crs":223,"alt":446,"ele":114}</desc>
+      </trkpt>
+      <trkpt lat="48.950685882055" lon="1.9741499237735">
+        <ele>434</ele>
+        <time>2025-09-19T09:09:42+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #43</name>
+        <desc>{"spd":46.6,"crs":218,"alt":434,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="48.946997718931" lon="1.9702078308928">
+        <ele>425</ele>
+        <time>2025-09-19T09:09:53+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #44</name>
+        <desc>{"spd":44.69,"crs":213,"alt":425,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.942992803686" lon="1.9664720166493">
+        <ele>420</ele>
+        <time>2025-09-19T09:10:05+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #45</name>
+        <desc>{"spd":42.76,"crs":210,"alt":420,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="48.940967610151" lon="1.9649082049746">
+        <ele>415</ele>
+        <time>2025-09-19T09:10:11+00:00</time>
+        <magvar>1.01</magvar>
+        <name>Point #46</name>
+        <desc>{"spd":41.95,"crs":204,"alt":415,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.937165243597" lon="1.9626564905066">
+        <ele>410</ele>
+        <time>2025-09-19T09:10:22+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #47</name>
+        <desc>{"spd":41.05,"crs":198,"alt":410,"ele":99}</desc>
+      </trkpt>
+      <trkpt lat="48.932618438312" lon="1.9606574066002">
+        <ele>411</ele>
+        <time>2025-09-19T09:10:35+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #48</name>
+        <desc>{"spd":40.27,"crs":195,"alt":411,"ele":79}</desc>
+      </trkpt>
+      <trkpt lat="48.928765277424" lon="1.9593029748667">
+        <ele>407</ele>
+        <time>2025-09-19T09:10:46+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #49</name>
+        <desc>{"spd":39.57,"crs":189,"alt":407,"ele":93}</desc>
+      </trkpt>
+      <trkpt lat="48.924213107721" lon="1.9578933902103">
+        <ele>397</ele>
+        <time>2025-09-19T09:10:59+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #50</name>
+        <desc>{"spd":39.86,"crs":194,"alt":397,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.919800496706" lon="1.9560862518865">
+        <ele>400</ele>
+        <time>2025-09-19T09:11:12+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #51</name>
+        <desc>{"spd":38.46,"crs":192,"alt":400,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="48.916728654922" lon="1.9553138595093">
+        <ele>397</ele>
+        <time>2025-09-19T09:11:21+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #52</name>
+        <desc>{"spd":38.86,"crs":187,"alt":397,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.914639675104" lon="1.955114873128">
+        <ele>395</ele>
+        <time>2025-09-19T09:11:27+00:00</time>
+        <magvar>1.05</magvar>
+        <name>Point #53</name>
+        <desc>{"spd":38.84,"crs":181,"alt":395,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.911834000655" lon="1.9551539327967">
+        <ele>395</ele>
+        <time>2025-09-19T09:11:35+00:00</time>
+        <magvar>1.05</magvar>
+        <name>Point #54</name>
+        <desc>{"spd":39,"crs":176,"alt":395,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.907010885932" lon="1.9554167892802">
+        <ele>396</ele>
+        <time>2025-09-19T09:11:48+00:00</time>
+        <magvar>1.05</magvar>
+        <name>Point #55</name>
+        <desc>{"spd":38.13,"crs":181,"alt":396,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.903943989471" lon="1.9551276974398">
+        <ele>399</ele>
+        <time>2025-09-19T09:11:57+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #56</name>
+        <desc>{"spd":37.57,"crs":187,"alt":399,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="48.899211189755" lon="1.9538539834339">
+        <ele>399</ele>
+        <time>2025-09-19T09:12:12+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #57</name>
+        <desc>{"spd":38.86,"crs":190,"alt":399,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="48.894670126074" lon="1.9525341689605">
+        <ele>422</ele>
+        <time>2025-09-19T09:12:25+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #58</name>
+        <desc>{"spd":40.53,"crs":192,"alt":422,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.893225840338" lon="1.9521806202847">
+        <ele>430</ele>
+        <time>2025-09-19T09:12:29+00:00</time>
+        <magvar>0.99</magvar>
+        <name>Point #59</name>
+        <desc>{"spd":40.62,"crs":186,"alt":430,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="48.890724596613" lon="1.9520189333725">
+        <ele>443</ele>
+        <time>2025-09-19T09:12:36+00:00</time>
+        <magvar>0.96</magvar>
+        <name>Point #60</name>
+        <desc>{"spd":39.45,"crs":180,"alt":443,"ele":182}</desc>
+      </trkpt>
+      <trkpt lat="48.887855680705" lon="1.9519262295235">
+        <ele>452</ele>
+        <time>2025-09-19T09:12:44+00:00</time>
+        <magvar>0.95</magvar>
+        <name>Point #61</name>
+        <desc>{"spd":39.82,"crs":186,"alt":452,"ele":189}</desc>
+      </trkpt>
+      <trkpt lat="48.886447856248" lon="1.9515913724917">
+        <ele>461</ele>
+        <time>2025-09-19T09:12:48+00:00</time>
+        <magvar>0.93</magvar>
+        <name>Point #62</name>
+        <desc>{"spd":39.71,"crs":191,"alt":461,"ele":195}</desc>
+      </trkpt>
+      <trkpt lat="48.881917856679" lon="1.9499308336544">
+        <ele>490</ele>
+        <time>2025-09-19T09:13:01+00:00</time>
+        <magvar>0.88</magvar>
+        <name>Point #63</name>
+        <desc>{"spd":40.08,"crs":196,"alt":490,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.880555587866" lon="1.949247876184">
+        <ele>501</ele>
+        <time>2025-09-19T09:13:05+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #64</name>
+        <desc>{"spd":39.86,"crs":201,"alt":501,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="48.876401684292" lon="1.946512442084">
+        <ele>532</ele>
+        <time>2025-09-19T09:13:18+00:00</time>
+        <magvar>0.81</magvar>
+        <name>Point #65</name>
+        <desc>{"spd":38.29,"crs":204,"alt":532,"ele":113}</desc>
+      </trkpt>
+      <trkpt lat="48.873912426689" lon="1.9446250051278">
+        <ele>541</ele>
+        <time>2025-09-19T09:13:26+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #66</name>
+        <desc>{"spd":39.27,"crs":210,"alt":541,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.869690420152" lon="1.9412292446959">
+        <ele>546</ele>
+        <time>2025-09-19T09:13:39+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #67</name>
+        <desc>{"spd":42.7,"crs":208,"alt":546,"ele":107}</desc>
+      </trkpt>
+      <trkpt lat="48.865571511024" lon="1.9380239211041">
+        <ele>559</ele>
+        <time>2025-09-19T09:13:50+00:00</time>
+        <magvar>0.76</magvar>
+        <name>Point #68</name>
+        <desc>{"spd":42.81,"crs":204,"alt":559,"ele":120}</desc>
+      </trkpt>
+      <trkpt lat="48.861617222474" lon="1.9358534272778">
+        <ele>567</ele>
+        <time>2025-09-19T09:14:01+00:00</time>
+        <magvar>0.74</magvar>
+        <name>Point #69</name>
+        <desc>{"spd":42.71,"crs":198,"alt":567,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="48.857041625352" lon="1.9338410999644">
+        <ele>561</ele>
+        <time>2025-09-19T09:14:13+00:00</time>
+        <magvar>0.75</magvar>
+        <name>Point #70</name>
+        <desc>{"spd":45,"crs":194,"alt":561,"ele":106}</desc>
+      </trkpt>
+      <trkpt lat="48.852345412643" lon="1.9322089757788">
+        <ele>566</ele>
+        <time>2025-09-19T09:14:25+00:00</time>
+        <magvar>0.74</magvar>
+        <name>Point #71</name>
+        <desc>{"spd":45.2,"crs":193,"alt":566,"ele":71}</desc>
+      </trkpt>
+      <trkpt lat="48.847607332327" lon="1.9307963736373">
+        <ele>583</ele>
+        <time>2025-09-19T09:14:38+00:00</time>
+        <magvar>0.72</magvar>
+        <name>Point #72</name>
+        <desc>{"spd":43.81,"crs":189,"alt":583,"ele":93}</desc>
+      </trkpt>
+      <trkpt lat="48.84282264863" lon="1.9298014417309">
+        <ele>577</ele>
+        <time>2025-09-19T09:14:50+00:00</time>
+        <magvar>0.72</magvar>
+        <name>Point #73</name>
+        <desc>{"spd":45.38,"crs":188,"alt":577,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.837993037932" lon="1.9289121218044">
+        <ele>585</ele>
+        <time>2025-09-19T09:15:02+00:00</time>
+        <magvar>0.71</magvar>
+        <name>Point #74</name>
+        <desc>{"spd":44.99,"crs":186,"alt":585,"ele":92}</desc>
+      </trkpt>
+      <trkpt lat="48.833256927364" lon="1.9281222950685">
+        <ele>599</ele>
+        <time>2025-09-19T09:15:14+00:00</time>
+        <magvar>0.69</magvar>
+        <name>Point #75</name>
+        <desc>{"spd":44,"crs":186,"alt":599,"ele":110}</desc>
+      </trkpt>
+      <trkpt lat="48.829188644931" lon="1.9274202268589">
+        <ele>565</ele>
+        <time>2025-09-19T09:15:24+00:00</time>
+        <magvar>0.74</magvar>
+        <name>Point #76</name>
+        <desc>{"spd":48.52,"crs":188,"alt":565,"ele":113}</desc>
+      </trkpt>
+      <trkpt lat="48.827000758656" lon="1.9268110301364">
+        <ele>543</ele>
+        <time>2025-09-19T09:15:29+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #77</name>
+        <desc>{"spd":49.97,"crs":194,"alt":543,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="48.824918651999" lon="1.9258079677838">
+        <ele>538</ele>
+        <time>2025-09-19T09:15:34+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #78</name>
+        <desc>{"spd":47.97,"crs":200,"alt":538,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.820533030712" lon="1.923033390196">
+        <ele>540</ele>
+        <time>2025-09-19T09:15:46+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #79</name>
+        <desc>{"spd":41.68,"crs":203,"alt":540,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="48.818466388666" lon="1.9219354446995">
+        <ele>538</ele>
+        <time>2025-09-19T09:15:52+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #80</name>
+        <desc>{"spd":40.14,"crs":198,"alt":538,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="48.814042001077" lon="1.9201670307684">
+        <ele>534</ele>
+        <time>2025-09-19T09:16:04+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #81</name>
+        <desc>{"spd":38.28,"crs":195,"alt":534,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="48.809501649857" lon="1.9184776581842">
+        <ele>539</ele>
+        <time>2025-09-19T09:16:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #82</name>
+        <desc>{"spd":36.38,"crs":194,"alt":539,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="48.805102449887" lon="1.9168944004941">
+        <ele>540</ele>
+        <time>2025-09-19T09:16:32+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #83</name>
+        <desc>{"spd":35.94,"crs":193,"alt":540,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.800643864133" lon="1.9151787925529">
+        <ele>542</ele>
+        <time>2025-09-19T09:16:46+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #84</name>
+        <desc>{"spd":37.44,"crs":195,"alt":542,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.796245628082" lon="1.9134737458098">
+        <ele>538</ele>
+        <time>2025-09-19T09:17:00+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #85</name>
+        <desc>{"spd":39.79,"crs":195,"alt":538,"ele":89}</desc>
+      </trkpt>
+      <trkpt lat="48.791747102559" lon="1.9112343527394">
+        <ele>537</ele>
+        <time>2025-09-19T09:17:13+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #86</name>
+        <desc>{"spd":41.08,"crs":200,"alt":537,"ele":84}</desc>
+      </trkpt>
+      <trkpt lat="48.787244302266" lon="1.9087061192858">
+        <ele>537</ele>
+        <time>2025-09-19T09:17:26+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #87</name>
+        <desc>{"spd":40.94,"crs":200,"alt":537,"ele":91}</desc>
+      </trkpt>
+      <trkpt lat="48.782717697368" lon="1.9063351303357">
+        <ele>538</ele>
+        <time>2025-09-19T09:17:39+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #88</name>
+        <desc>{"spd":41.34,"crs":198,"alt":538,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="48.778395568997" lon="1.9043557439017">
+        <ele>535</ele>
+        <time>2025-09-19T09:17:51+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #89</name>
+        <desc>{"spd":42.14,"crs":196,"alt":535,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="48.774030902468" lon="1.9024070352334">
+        <ele>533</ele>
+        <time>2025-09-19T09:18:02+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #90</name>
+        <desc>{"spd":42.06,"crs":197,"alt":533,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.769394829915" lon="1.9002172630298">
+        <ele>534</ele>
+        <time>2025-09-19T09:18:15+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #91</name>
+        <desc>{"spd":41.24,"crs":198,"alt":534,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.764821412087" lon="1.8980028480309">
+        <ele>536</ele>
+        <time>2025-09-19T09:18:28+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #92</name>
+        <desc>{"spd":41.22,"crs":198,"alt":536,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.760175365069" lon="1.8957762792724">
+        <ele>535</ele>
+        <time>2025-09-19T09:18:42+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #93</name>
+        <desc>{"spd":41.97,"crs":198,"alt":535,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="48.755885716573" lon="1.8936976511049">
+        <ele>534</ele>
+        <time>2025-09-19T09:18:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #94</name>
+        <desc>{"spd":41.59,"crs":198,"alt":534,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.751283716456" lon="1.891485834496">
+        <ele>535</ele>
+        <time>2025-09-19T09:19:07+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #95</name>
+        <desc>{"spd":41.08,"crs":197,"alt":535,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="48.746708077424" lon="1.8893417436647">
+        <ele>535</ele>
+        <time>2025-09-19T09:19:20+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #96</name>
+        <desc>{"spd":40.89,"crs":198,"alt":535,"ele":177}</desc>
+      </trkpt>
+      <trkpt lat="48.742096480028" lon="1.8872122373449">
+        <ele>537</ele>
+        <time>2025-09-19T09:19:33+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #97</name>
+        <desc>{"spd":41.5,"crs":197,"alt":537,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="48.737762072169" lon="1.8852634448576">
+        <ele>537</ele>
+        <time>2025-09-19T09:19:45+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #98</name>
+        <desc>{"spd":42.28,"crs":196,"alt":537,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="48.733372553297" lon="1.8833610042947">
+        <ele>535</ele>
+        <time>2025-09-19T09:19:57+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #99</name>
+        <desc>{"spd":42.23,"crs":196,"alt":535,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.729027919517" lon="1.8814411293733">
+        <ele>538</ele>
+        <time>2025-09-19T09:20:08+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #100</name>
+        <desc>{"spd":41.78,"crs":197,"alt":538,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.724720040382" lon="1.8794166483003">
+        <ele>537</ele>
+        <time>2025-09-19T09:20:20+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #101</name>
+        <desc>{"spd":41.8,"crs":198,"alt":537,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.720428925053" lon="1.8772902432847">
+        <ele>539</ele>
+        <time>2025-09-19T09:20:32+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #102</name>
+        <desc>{"spd":41.91,"crs":198,"alt":539,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="48.716107173868" lon="1.8751563783753">
+        <ele>539</ele>
+        <time>2025-09-19T09:20:45+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #103</name>
+        <desc>{"spd":42.18,"crs":198,"alt":539,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.71174330362" lon="1.8731373455393">
+        <ele>537</ele>
+        <time>2025-09-19T09:20:57+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #104</name>
+        <desc>{"spd":42.24,"crs":196,"alt":537,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.707402693153" lon="1.8712120223808">
+        <ele>539</ele>
+        <time>2025-09-19T09:21:09+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #105</name>
+        <desc>{"spd":41.69,"crs":195,"alt":539,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="48.705937578388" lon="1.870747581126">
+        <ele>538</ele>
+        <time>2025-09-19T09:21:13+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #106</name>
+        <desc>{"spd":41.48,"crs":188,"alt":538,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="48.704829071694" lon="1.8705969583261">
+        <ele>537</ele>
+        <time>2025-09-19T09:21:16+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #107</name>
+        <desc>{"spd":41.4,"crs":182,"alt":537,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.70371876289" lon="1.8706538714486">
+        <ele>537</ele>
+        <time>2025-09-19T09:21:19+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #108</name>
+        <desc>{"spd":41.39,"crs":174,"alt":537,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.702986687467" lon="1.8708197493124">
+        <ele>538</ele>
+        <time>2025-09-19T09:21:21+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #109</name>
+        <desc>{"spd":41.29,"crs":169,"alt":538,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.701914055318" lon="1.8712491542118">
+        <ele>539</ele>
+        <time>2025-09-19T09:21:24+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #110</name>
+        <desc>{"spd":41.1,"crs":162,"alt":539,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.700877800629" lon="1.8718475382793">
+        <ele>540</ele>
+        <time>2025-09-19T09:21:27+00:00</time>
+        <magvar>0.77</magvar>
+        <name>Point #111</name>
+        <desc>{"spd":41.05,"crs":156,"alt":540,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.698571939067" lon="1.8736208137142">
+        <ele>541</ele>
+        <time>2025-09-19T09:21:34+00:00</time>
+        <magvar>0.77</magvar>
+        <name>Point #112</name>
+        <desc>{"spd":41.27,"crs":151,"alt":541,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.694903599144" lon="1.8764878436941">
+        <ele>538</ele>
+        <time>2025-09-19T09:21:45+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #113</name>
+        <desc>{"spd":42.12,"crs":156,"alt":538,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="48.691730126784" lon="1.8783333711344">
+        <ele>539</ele>
+        <time>2025-09-19T09:21:54+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #114</name>
+        <desc>{"spd":42.14,"crs":161,"alt":539,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.687358754732" lon="1.8802787270414">
+        <ele>538</ele>
+        <time>2025-09-19T09:22:06+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #115</name>
+        <desc>{"spd":42.38,"crs":165,"alt":538,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="48.68295192723" lon="1.8820529244858">
+        <ele>538</ele>
+        <time>2025-09-19T09:22:17+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #116</name>
+        <desc>{"spd":42.3,"crs":165,"alt":538,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.678541956515" lon="1.8839667644369">
+        <ele>537</ele>
+        <time>2025-09-19T09:22:29+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #117</name>
+        <desc>{"spd":42.59,"crs":163,"alt":537,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="48.674142127902" lon="1.8859964422899">
+        <ele>537</ele>
+        <time>2025-09-19T09:22:42+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #118</name>
+        <desc>{"spd":42.7,"crs":163,"alt":537,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="48.669720673979" lon="1.8880165647733">
+        <ele>536</ele>
+        <time>2025-09-19T09:22:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #119</name>
+        <desc>{"spd":42.93,"crs":164,"alt":536,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="48.665261375763" lon="1.8898749165255">
+        <ele>537</ele>
+        <time>2025-09-19T09:23:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #120</name>
+        <desc>{"spd":42.77,"crs":165,"alt":537,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.660786151931" lon="1.8916199449467">
+        <ele>537</ele>
+        <time>2025-09-19T09:23:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #121</name>
+        <desc>{"spd":42.93,"crs":166,"alt":537,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="48.656281800986" lon="1.8932888656872">
+        <ele>537</ele>
+        <time>2025-09-19T09:23:30+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #122</name>
+        <desc>{"spd":43.06,"crs":166,"alt":537,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.651787969329" lon="1.894990308212">
+        <ele>537</ele>
+        <time>2025-09-19T09:23:42+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #123</name>
+        <desc>{"spd":42.85,"crs":166,"alt":537,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="48.647308680274" lon="1.8966221809405">
+        <ele>537</ele>
+        <time>2025-09-19T09:23:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #124</name>
+        <desc>{"spd":42.65,"crs":167,"alt":537,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.642831444786" lon="1.898188088091">
+        <ele>538</ele>
+        <time>2025-09-19T09:24:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #125</name>
+        <desc>{"spd":42.56,"crs":167,"alt":538,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.638362297834" lon="1.8997894506919">
+        <ele>538</ele>
+        <time>2025-09-19T09:24:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #126</name>
+        <desc>{"spd":42.59,"crs":166,"alt":538,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.633902161427" lon="1.9014703575539">
+        <ele>538</ele>
+        <time>2025-09-19T09:24:29+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #127</name>
+        <desc>{"spd":42.61,"crs":166,"alt":538,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="48.629458788828" lon="1.9032350834477">
+        <ele>537</ele>
+        <time>2025-09-19T09:24:41+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #128</name>
+        <desc>{"spd":42.54,"crs":165,"alt":537,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="48.625040184752" lon="1.9050587341207">
+        <ele>538</ele>
+        <time>2025-09-19T09:24:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #129</name>
+        <desc>{"spd":42.41,"crs":165,"alt":538,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="48.620616844901" lon="1.9067927822488">
+        <ele>538</ele>
+        <time>2025-09-19T09:25:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #130</name>
+        <desc>{"spd":42.28,"crs":166,"alt":538,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.61620293469" lon="1.9083954021352">
+        <ele>539</ele>
+        <time>2025-09-19T09:25:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #131</name>
+        <desc>{"spd":42,"crs":167,"alt":539,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="48.611791245685" lon="1.9099709484744">
+        <ele>539</ele>
+        <time>2025-09-19T09:25:30+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #132</name>
+        <desc>{"spd":42.1,"crs":167,"alt":539,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="48.607366941915" lon="1.9115868955868">
+        <ele>538</ele>
+        <time>2025-09-19T09:25:42+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #133</name>
+        <desc>{"spd":42.28,"crs":166,"alt":538,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.602966819935" lon="1.9132831413317">
+        <ele>539</ele>
+        <time>2025-09-19T09:25:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #134</name>
+        <desc>{"spd":41.81,"crs":166,"alt":539,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.598603997425" lon="1.9149750284868">
+        <ele>540</ele>
+        <time>2025-09-19T09:26:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #135</name>
+        <desc>{"spd":41.93,"crs":166,"alt":540,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.594193398066" lon="1.9166342262197">
+        <ele>539</ele>
+        <time>2025-09-19T09:26:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #136</name>
+        <desc>{"spd":42.05,"crs":167,"alt":539,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="48.589802454271" lon="1.9182101078349">
+        <ele>541</ele>
+        <time>2025-09-19T09:26:29+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #137</name>
+        <desc>{"spd":41.85,"crs":167,"alt":541,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.58538602949" lon="1.9197792001086">
+        <ele>541</ele>
+        <time>2025-09-19T09:26:41+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #138</name>
+        <desc>{"spd":42.34,"crs":167,"alt":541,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="48.580937627748" lon="1.9213678222168">
+        <ele>540</ele>
+        <time>2025-09-19T09:26:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #139</name>
+        <desc>{"spd":42.28,"crs":166,"alt":540,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="48.576542995915" lon="1.9230976793933">
+        <ele>541</ele>
+        <time>2025-09-19T09:27:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #140</name>
+        <desc>{"spd":42.09,"crs":165,"alt":541,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="48.572155907795" lon="1.9248810969311">
+        <ele>539</ele>
+        <time>2025-09-19T09:27:18+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #141</name>
+        <desc>{"spd":42.24,"crs":165,"alt":539,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.567772298165" lon="1.9266712199915">
+        <ele>541</ele>
+        <time>2025-09-19T09:27:30+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #142</name>
+        <desc>{"spd":42.11,"crs":166,"alt":541,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.563353819818" lon="1.9282785337436">
+        <ele>541</ele>
+        <time>2025-09-19T09:27:42+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #143</name>
+        <desc>{"spd":42.15,"crs":167,"alt":541,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="48.558901520491" lon="1.9298462010938">
+        <ele>540</ele>
+        <time>2025-09-19T09:27:54+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #144</name>
+        <desc>{"spd":42.54,"crs":167,"alt":540,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="48.5544132628" lon="1.9314603880066">
+        <ele>541</ele>
+        <time>2025-09-19T09:28:06+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #145</name>
+        <desc>{"spd":42.99,"crs":166,"alt":541,"ele":159}</desc>
+      </trkpt>
+      <trkpt lat="48.549916371748" lon="1.9332092721033">
+        <ele>539</ele>
+        <time>2025-09-19T09:28:18+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #146</name>
+        <desc>{"spd":42.96,"crs":166,"alt":539,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.545451541476" lon="1.9345968123543">
+        <ele>553</ele>
+        <time>2025-09-19T09:28:30+00:00</time>
+        <magvar>0.77</magvar>
+        <name>Point #147</name>
+        <desc>{"spd":40.68,"crs":170,"alt":553,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="48.540859348186" lon="1.9359394256044">
+        <ele>584</ele>
+        <time>2025-09-19T09:28:43+00:00</time>
+        <magvar>0.72</magvar>
+        <name>Point #148</name>
+        <desc>{"spd":39.48,"crs":168,"alt":584,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.536399840422" lon="1.9372003991175">
+        <ele>615</ele>
+        <time>2025-09-19T09:28:56+00:00</time>
+        <magvar>0.67</magvar>
+        <name>Point #149</name>
+        <desc>{"spd":38.2,"crs":170,"alt":615,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="48.532073353462" lon="1.9383161142487">
+        <ele>645</ele>
+        <time>2025-09-19T09:29:09+00:00</time>
+        <magvar>0.62</magvar>
+        <name>Point #150</name>
+        <desc>{"spd":37.17,"crs":170,"alt":645,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="48.527457313657" lon="1.9395257905144">
+        <ele>673</ele>
+        <time>2025-09-19T09:29:23+00:00</time>
+        <magvar>0.57</magvar>
+        <name>Point #151</name>
+        <desc>{"spd":37.24,"crs":170,"alt":673,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.522709761791" lon="1.9406828284282">
+        <ele>688</ele>
+        <time>2025-09-19T09:29:37+00:00</time>
+        <magvar>0.55</magvar>
+        <name>Point #152</name>
+        <desc>{"spd":39.34,"crs":172,"alt":688,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="48.517976333432" lon="1.9416635949183">
+        <ele>696</ele>
+        <time>2025-09-19T09:29:50+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #153</name>
+        <desc>{"spd":41.84,"crs":172,"alt":696,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.513409285851" lon="1.9426960777509">
+        <ele>704</ele>
+        <time>2025-09-19T09:30:02+00:00</time>
+        <magvar>0.52</magvar>
+        <name>Point #154</name>
+        <desc>{"spd":43.77,"crs":171,"alt":704,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="48.508585039571" lon="1.9440079294163">
+        <ele>702</ele>
+        <time>2025-09-19T09:30:14+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #155</name>
+        <desc>{"spd":46.45,"crs":169,"alt":702,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="48.504124567889" lon="1.945243924858">
+        <ele>701</ele>
+        <time>2025-09-19T09:30:25+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #156</name>
+        <desc>{"spd":44.93,"crs":170,"alt":701,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="48.499472066805" lon="1.946570528673">
+        <ele>701</ele>
+        <time>2025-09-19T09:30:36+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #157</name>
+        <desc>{"spd":43.21,"crs":169,"alt":701,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="48.494977313139" lon="1.947918506341">
+        <ele>700</ele>
+        <time>2025-09-19T09:30:49+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #158</name>
+        <desc>{"spd":41.9,"crs":168,"alt":700,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="48.490243633323" lon="1.9494036119449">
+        <ele>704</ele>
+        <time>2025-09-19T09:31:02+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #159</name>
+        <desc>{"spd":40.92,"crs":168,"alt":704,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="48.485555257693" lon="1.950814956801">
+        <ele>703</ele>
+        <time>2025-09-19T09:31:15+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #160</name>
+        <desc>{"spd":40.98,"crs":170,"alt":703,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="48.480833983094" lon="1.9519870821405">
+        <ele>703</ele>
+        <time>2025-09-19T09:31:28+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #161</name>
+        <desc>{"spd":40.97,"crs":171,"alt":703,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="48.476084168114" lon="1.9531362410653">
+        <ele>703</ele>
+        <time>2025-09-19T09:31:41+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #162</name>
+        <desc>{"spd":41.17,"crs":171,"alt":703,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="48.471317589328" lon="1.954314066099">
+        <ele>704</ele>
+        <time>2025-09-19T09:31:54+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #163</name>
+        <desc>{"spd":41.39,"crs":170,"alt":704,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="48.466519704134" lon="1.9555778056401">
+        <ele>700</ele>
+        <time>2025-09-19T09:32:07+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #164</name>
+        <desc>{"spd":41.94,"crs":170,"alt":700,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.462091628507" lon="1.9568500947225">
+        <ele>700</ele>
+        <time>2025-09-19T09:32:19+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #165</name>
+        <desc>{"spd":41.69,"crs":169,"alt":700,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="48.457333054439" lon="1.9583183527011">
+        <ele>700</ele>
+        <time>2025-09-19T09:32:32+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #166</name>
+        <desc>{"spd":41.55,"crs":168,"alt":700,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.452574606099" lon="1.9597623031605">
+        <ele>701</ele>
+        <time>2025-09-19T09:32:44+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #167</name>
+        <desc>{"spd":41.49,"crs":169,"alt":701,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.447796627924" lon="1.9610127992946">
+        <ele>701</ele>
+        <time>2025-09-19T09:32:57+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #168</name>
+        <desc>{"spd":41.47,"crs":171,"alt":701,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="48.443039814055" lon="1.9621485471744">
+        <ele>701</ele>
+        <time>2025-09-19T09:33:11+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #169</name>
+        <desc>{"spd":41.34,"crs":171,"alt":701,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.438261542514" lon="1.963384291159">
+        <ele>702</ele>
+        <time>2025-09-19T09:33:24+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #170</name>
+        <desc>{"spd":41.57,"crs":170,"alt":702,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="48.433832922064" lon="1.9645957276243">
+        <ele>701</ele>
+        <time>2025-09-19T09:33:36+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #171</name>
+        <desc>{"spd":41.86,"crs":169,"alt":701,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.429052848414" lon="1.9659985229391">
+        <ele>701</ele>
+        <time>2025-09-19T09:33:49+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #172</name>
+        <desc>{"spd":41.55,"crs":168,"alt":701,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.42428002511" lon="1.9674431439507">
+        <ele>702</ele>
+        <time>2025-09-19T09:34:02+00:00</time>
+        <magvar>0.53</magvar>
+        <name>Point #173</name>
+        <desc>{"spd":41.74,"crs":169,"alt":702,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.419838538438" lon="1.9686897844094">
+        <ele>699</ele>
+        <time>2025-09-19T09:34:14+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #174</name>
+        <desc>{"spd":42,"crs":170,"alt":699,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.415057249412" lon="1.9699685275573">
+        <ele>700</ele>
+        <time>2025-09-19T09:34:27+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #175</name>
+        <desc>{"spd":41.19,"crs":170,"alt":700,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.41031803754" lon="1.9712161738444">
+        <ele>701</ele>
+        <time>2025-09-19T09:34:40+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #176</name>
+        <desc>{"spd":41.26,"crs":170,"alt":701,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.405548483178" lon="1.9723781570811">
+        <ele>700</ele>
+        <time>2025-09-19T09:34:52+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #177</name>
+        <desc>{"spd":41.45,"crs":171,"alt":700,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.400777545803" lon="1.9735163357127">
+        <ele>702</ele>
+        <time>2025-09-19T09:35:05+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #178</name>
+        <desc>{"spd":41.31,"crs":171,"alt":702,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="48.395986575678" lon="1.9747732859123">
+        <ele>701</ele>
+        <time>2025-09-19T09:35:19+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #179</name>
+        <desc>{"spd":41.87,"crs":169,"alt":701,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.391232192561" lon="1.9762039091456">
+        <ele>721</ele>
+        <time>2025-09-19T09:35:32+00:00</time>
+        <magvar>0.51</magvar>
+        <name>Point #180</name>
+        <desc>{"spd":41.09,"crs":167,"alt":721,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="48.386599724226" lon="1.9777419883776">
+        <ele>747</ele>
+        <time>2025-09-19T09:35:45+00:00</time>
+        <magvar>0.46</magvar>
+        <name>Point #181</name>
+        <desc>{"spd":40.22,"crs":168,"alt":747,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="48.381999861494" lon="1.9790825899709">
+        <ele>771</ele>
+        <time>2025-09-19T09:35:58+00:00</time>
+        <magvar>0.43</magvar>
+        <name>Point #182</name>
+        <desc>{"spd":40.11,"crs":169,"alt":771,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.377405111723" lon="1.9802254624683">
+        <ele>795</ele>
+        <time>2025-09-19T09:36:11+00:00</time>
+        <magvar>0.39</magvar>
+        <name>Point #183</name>
+        <desc>{"spd":39.65,"crs":171,"alt":795,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.372847451873" lon="1.9813680835087">
+        <ele>821</ele>
+        <time>2025-09-19T09:36:24+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #184</name>
+        <desc>{"spd":39.61,"crs":170,"alt":821,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.368280362383" lon="1.982703488322">
+        <ele>847</ele>
+        <time>2025-09-19T09:36:37+00:00</time>
+        <magvar>0.31</magvar>
+        <name>Point #185</name>
+        <desc>{"spd":39.91,"crs":168,"alt":847,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.363704555713" lon="1.9840518850852">
+        <ele>873</ele>
+        <time>2025-09-19T09:36:50+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #186</name>
+        <desc>{"spd":39.85,"crs":169,"alt":873,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.359133400999" lon="1.9853101763893">
+        <ele>898</ele>
+        <time>2025-09-19T09:37:02+00:00</time>
+        <magvar>0.23</magvar>
+        <name>Point #187</name>
+        <desc>{"spd":39.7,"crs":170,"alt":898,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="48.354569370903" lon="1.986459000038">
+        <ele>924</ele>
+        <time>2025-09-19T09:37:15+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #188</name>
+        <desc>{"spd":39.49,"crs":171,"alt":924,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="48.350027385213" lon="1.9875281117875">
+        <ele>950</ele>
+        <time>2025-09-19T09:37:29+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #189</name>
+        <desc>{"spd":39.28,"crs":171,"alt":950,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="48.345510042318" lon="1.9886742532272">
+        <ele>976</ele>
+        <time>2025-09-19T09:37:42+00:00</time>
+        <magvar>0.11</magvar>
+        <name>Point #190</name>
+        <desc>{"spd":39.17,"crs":170,"alt":976,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="48.341021197893" lon="1.9898157846201">
+        <ele>968</ele>
+        <time>2025-09-19T09:37:54+00:00</time>
+        <magvar>0.12</magvar>
+        <name>Point #191</name>
+        <desc>{"spd":44.56,"crs":172,"alt":968,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="48.336548320994" lon="1.9907830562461">
+        <ele>959</ele>
+        <time>2025-09-19T09:38:05+00:00</time>
+        <magvar>0.13</magvar>
+        <name>Point #192</name>
+        <desc>{"spd":46.7,"crs":172,"alt":959,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="48.331897286743" lon="1.9918622262794">
+        <ele>948</ele>
+        <time>2025-09-19T09:38:16+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #193</name>
+        <desc>{"spd":48.26,"crs":171,"alt":948,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.327179574453" lon="1.9931103754807">
+        <ele>946</ele>
+        <time>2025-09-19T09:38:27+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #194</name>
+        <desc>{"spd":48.05,"crs":169,"alt":946,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="48.322643330366" lon="1.9944743625838">
+        <ele>947</ele>
+        <time>2025-09-19T09:38:38+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #195</name>
+        <desc>{"spd":46.05,"crs":168,"alt":947,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="48.317873398818" lon="1.996060470121">
+        <ele>947</ele>
+        <time>2025-09-19T09:38:50+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #196</name>
+        <desc>{"spd":44.8,"crs":168,"alt":947,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="48.313214737036" lon="1.9975973758865">
+        <ele>950</ele>
+        <time>2025-09-19T09:39:01+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #197</name>
+        <desc>{"spd":43.7,"crs":168,"alt":950,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.308620238722" lon="1.9990176055599">
+        <ele>950</ele>
+        <time>2025-09-19T09:39:13+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #198</name>
+        <desc>{"spd":43.36,"crs":169,"alt":950,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="48.304038648539" lon="2.0002803392727">
+        <ele>950</ele>
+        <time>2025-09-19T09:39:25+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #199</name>
+        <desc>{"spd":42.93,"crs":170,"alt":950,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.299488113307" lon="2.0014248043317">
+        <ele>951</ele>
+        <time>2025-09-19T09:39:38+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #200</name>
+        <desc>{"spd":42.67,"crs":171,"alt":951,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.294954970524" lon="2.0025175530482">
+        <ele>952</ele>
+        <time>2025-09-19T09:39:50+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #201</name>
+        <desc>{"spd":42.56,"crs":171,"alt":952,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.290434777782" lon="2.0036052726228">
+        <ele>952</ele>
+        <time>2025-09-19T09:40:02+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #202</name>
+        <desc>{"spd":42.31,"crs":171,"alt":952,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="48.285945011348" lon="2.0047665014882">
+        <ele>950</ele>
+        <time>2025-09-19T09:40:14+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #203</name>
+        <desc>{"spd":42.31,"crs":170,"alt":950,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.28143743337" lon="2.0059531275202">
+        <ele>950</ele>
+        <time>2025-09-19T09:40:26+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #204</name>
+        <desc>{"spd":42.4,"crs":170,"alt":950,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.276942721613" lon="2.0072038751114">
+        <ele>950</ele>
+        <time>2025-09-19T09:40:38+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #205</name>
+        <desc>{"spd":42.4,"crs":169,"alt":950,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.272448931866" lon="2.0085863024015">
+        <ele>951</ele>
+        <time>2025-09-19T09:40:50+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #206</name>
+        <desc>{"spd":42.59,"crs":168,"alt":951,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="48.267921740234" lon="2.009877199309">
+        <ele>950</ele>
+        <time>2025-09-19T09:41:02+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #207</name>
+        <desc>{"spd":42.77,"crs":170,"alt":950,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.263366678775" lon="2.0110620651413">
+        <ele>950</ele>
+        <time>2025-09-19T09:41:13+00:00</time>
+        <magvar>0.15</magvar>
+        <name>Point #208</name>
+        <desc>{"spd":42.94,"crs":170,"alt":950,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.258767193228" lon="2.0123053528387">
+        <ele>950</ele>
+        <time>2025-09-19T09:41:25+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #209</name>
+        <desc>{"spd":43.53,"crs":169,"alt":950,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.25414880649" lon="2.013627598064">
+        <ele>949</ele>
+        <time>2025-09-19T09:41:38+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #210</name>
+        <desc>{"spd":43.9,"crs":169,"alt":949,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.249472458892" lon="2.0149614103157">
+        <ele>950</ele>
+        <time>2025-09-19T09:41:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #211</name>
+        <desc>{"spd":43.95,"crs":169,"alt":950,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.244787268386" lon="2.0162673946489">
+        <ele>949</ele>
+        <time>2025-09-19T09:42:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #212</name>
+        <desc>{"spd":44.41,"crs":170,"alt":949,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.24005874344" lon="2.0175154600311">
+        <ele>950</ele>
+        <time>2025-09-19T09:42:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #213</name>
+        <desc>{"spd":44.58,"crs":171,"alt":950,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.2353011752" lon="2.0186792872865">
+        <ele>951</ele>
+        <time>2025-09-19T09:42:26+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #214</name>
+        <desc>{"spd":44.65,"crs":171,"alt":951,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.230520137631" lon="2.0198690984417">
+        <ele>950</ele>
+        <time>2025-09-19T09:42:38+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #215</name>
+        <desc>{"spd":45.17,"crs":171,"alt":950,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.225702596873" lon="2.0211197622139">
+        <ele>950</ele>
+        <time>2025-09-19T09:42:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #216</name>
+        <desc>{"spd":45.27,"crs":170,"alt":950,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.220912800215" lon="2.0224086474646">
+        <ele>949</ele>
+        <time>2025-09-19T09:43:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #217</name>
+        <desc>{"spd":44.99,"crs":169,"alt":949,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="48.216165457897" lon="2.0238284580428">
+        <ele>951</ele>
+        <time>2025-09-19T09:43:13+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #218</name>
+        <desc>{"spd":44.79,"crs":168,"alt":951,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.211433370643" lon="2.0252795331199">
+        <ele>949</ele>
+        <time>2025-09-19T09:43:25+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #219</name>
+        <desc>{"spd":44.87,"crs":169,"alt":949,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.206680286721" lon="2.026521898808">
+        <ele>949</ele>
+        <time>2025-09-19T09:43:37+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #220</name>
+        <desc>{"spd":44.62,"crs":171,"alt":949,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.201945642986" lon="2.0277234446276">
+        <ele>949</ele>
+        <time>2025-09-19T09:43:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #221</name>
+        <desc>{"spd":44.58,"crs":170,"alt":949,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.19721016106" lon="2.0290469471384">
+        <ele>950</ele>
+        <time>2025-09-19T09:44:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #222</name>
+        <desc>{"spd":44.67,"crs":169,"alt":950,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.192458041057" lon="2.0303240139056">
+        <ele>949</ele>
+        <time>2025-09-19T09:44:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #223</name>
+        <desc>{"spd":44.85,"crs":171,"alt":949,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="48.18768634931" lon="2.0314866676946">
+        <ele>949</ele>
+        <time>2025-09-19T09:44:26+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #224</name>
+        <desc>{"spd":44.7,"crs":171,"alt":949,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="48.182947682262" lon="2.0327360741813">
+        <ele>950</ele>
+        <time>2025-09-19T09:44:38+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #225</name>
+        <desc>{"spd":44.59,"crs":169,"alt":950,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="48.178214170084" lon="2.0341489277799">
+        <ele>950</ele>
+        <time>2025-09-19T09:44:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #226</name>
+        <desc>{"spd":44.82,"crs":168,"alt":950,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="48.17345777531" lon="2.0354961510767">
+        <ele>950</ele>
+        <time>2025-09-19T09:45:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #227</name>
+        <desc>{"spd":44.87,"crs":170,"alt":950,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.168688220948" lon="2.036657128485">
+        <ele>952</ele>
+        <time>2025-09-19T09:45:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #228</name>
+        <desc>{"spd":44.85,"crs":171,"alt":952,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.163899136752" lon="2.0378564950098">
+        <ele>951</ele>
+        <time>2025-09-19T09:45:25+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #229</name>
+        <desc>{"spd":45,"crs":171,"alt":951,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.15911835064" lon="2.0390794146825">
+        <ele>953</ele>
+        <time>2025-09-19T09:45:37+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #230</name>
+        <desc>{"spd":44.95,"crs":170,"alt":953,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="48.154344186232" lon="2.0403880812247">
+        <ele>952</ele>
+        <time>2025-09-19T09:45:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #231</name>
+        <desc>{"spd":44.92,"crs":169,"alt":952,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.149579870559" lon="2.041755169632">
+        <ele>953</ele>
+        <time>2025-09-19T09:46:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #232</name>
+        <desc>{"spd":45.03,"crs":169,"alt":953,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.144800006457" lon="2.0431542769093">
+        <ele>953</ele>
+        <time>2025-09-19T09:46:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #233</name>
+        <desc>{"spd":45.15,"crs":169,"alt":953,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.139999103777" lon="2.0444598421473">
+        <ele>953</ele>
+        <time>2025-09-19T09:46:26+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #234</name>
+        <desc>{"spd":45.33,"crs":170,"alt":953,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="48.135190699294" lon="2.0457172114421">
+        <ele>953</ele>
+        <time>2025-09-19T09:46:38+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #235</name>
+        <desc>{"spd":45.18,"crs":170,"alt":953,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="48.130384767473" lon="2.0469022449125">
+        <ele>952</ele>
+        <time>2025-09-19T09:46:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #236</name>
+        <desc>{"spd":45.13,"crs":171,"alt":952,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.125592456244" lon="2.0481860172023">
+        <ele>952</ele>
+        <time>2025-09-19T09:47:02+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #237</name>
+        <desc>{"spd":45.11,"crs":169,"alt":952,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="48.120809448928" lon="2.0495144650359">
+        <ele>953</ele>
+        <time>2025-09-19T09:47:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #238</name>
+        <desc>{"spd":45.16,"crs":169,"alt":953,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.11601881408" lon="2.050931341948">
+        <ele>954</ele>
+        <time>2025-09-19T09:47:25+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #239</name>
+        <desc>{"spd":45.28,"crs":169,"alt":954,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="48.111206847288" lon="2.052242103966">
+        <ele>953</ele>
+        <time>2025-09-19T09:47:37+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #240</name>
+        <desc>{"spd":45.28,"crs":170,"alt":953,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.106404645413" lon="2.0534609165062">
+        <ele>953</ele>
+        <time>2025-09-19T09:47:50+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #241</name>
+        <desc>{"spd":45.09,"crs":171,"alt":953,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="48.101614387751" lon="2.0546434354056">
+        <ele>953</ele>
+        <time>2025-09-19T09:48:02+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #242</name>
+        <desc>{"spd":44.96,"crs":171,"alt":953,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.096843953289" lon="2.0558651816119">
+        <ele>954</ele>
+        <time>2025-09-19T09:48:14+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #243</name>
+        <desc>{"spd":44.79,"crs":170,"alt":954,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.092082194097" lon="2.0571891032178">
+        <ele>954</ele>
+        <time>2025-09-19T09:48:26+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #244</name>
+        <desc>{"spd":45.01,"crs":169,"alt":954,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="48.087314651392" lon="2.058566333728">
+        <ele>954</ele>
+        <time>2025-09-19T09:48:38+00:00</time>
+        <magvar>0.16</magvar>
+        <name>Point #245</name>
+        <desc>{"spd":44.95,"crs":169,"alt":954,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="48.082558885261" lon="2.059980276974">
+        <ele>953</ele>
+        <time>2025-09-19T09:48:50+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #246</name>
+        <desc>{"spd":44.92,"crs":169,"alt":953,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="48.077807561539" lon="2.0613780431469">
+        <ele>954</ele>
+        <time>2025-09-19T09:49:02+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #247</name>
+        <desc>{"spd":44.95,"crs":169,"alt":954,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="48.073036330797" lon="2.0626648329218">
+        <ele>953</ele>
+        <time>2025-09-19T09:49:14+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #248</name>
+        <desc>{"spd":44.88,"crs":171,"alt":953,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="48.06824992881" lon="2.0637479424496">
+        <ele>953</ele>
+        <time>2025-09-19T09:49:26+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #249</name>
+        <desc>{"spd":44.8,"crs":172,"alt":953,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="48.063467592046" lon="2.064898693936">
+        <ele>953</ele>
+        <time>2025-09-19T09:49:37+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #250</name>
+        <desc>{"spd":44.93,"crs":171,"alt":953,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="48.058696528941" lon="2.0661731623132">
+        <ele>954</ele>
+        <time>2025-09-19T09:49:50+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #251</name>
+        <desc>{"spd":45,"crs":169,"alt":954,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="48.053917000115" lon="2.067533629017">
+        <ele>954</ele>
+        <time>2025-09-19T09:50:02+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #252</name>
+        <desc>{"spd":45.33,"crs":169,"alt":954,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="48.049499904782" lon="2.0688302256186">
+        <ele>953</ele>
+        <time>2025-09-19T09:50:13+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #253</name>
+        <desc>{"spd":45.57,"crs":169,"alt":953,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="48.045064830266" lon="2.0700477808733">
+        <ele>954</ele>
+        <time>2025-09-19T09:50:24+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #254</name>
+        <desc>{"spd":45.58,"crs":171,"alt":954,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.040607040793" lon="2.0711405295898">
+        <ele>954</ele>
+        <time>2025-09-19T09:50:35+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #255</name>
+        <desc>{"spd":45.76,"crs":171,"alt":954,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="48.03614661102" lon="2.0722462702562">
+        <ele>955</ele>
+        <time>2025-09-19T09:50:46+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #256</name>
+        <desc>{"spd":45.78,"crs":171,"alt":955,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="48.031663843475" lon="2.0733354147543">
+        <ele>955</ele>
+        <time>2025-09-19T09:50:57+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #257</name>
+        <desc>{"spd":46.02,"crs":171,"alt":955,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="48.02717160438" lon="2.0744623616357">
+        <ele>954</ele>
+        <time>2025-09-19T09:51:08+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #258</name>
+        <desc>{"spd":46.13,"crs":170,"alt":954,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="48.022667127706" lon="2.0756742171963">
+        <ele>953</ele>
+        <time>2025-09-19T09:51:19+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #259</name>
+        <desc>{"spd":46.45,"crs":169,"alt":953,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="48.018162986308" lon="2.076921025293">
+        <ele>954</ele>
+        <time>2025-09-19T09:51:30+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #260</name>
+        <desc>{"spd":46.06,"crs":169,"alt":954,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="48.013690402776" lon="2.0781887043287">
+        <ele>954</ele>
+        <time>2025-09-19T09:51:40+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #261</name>
+        <desc>{"spd":46,"crs":169,"alt":954,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="48.009232655212" lon="2.0794552098979">
+        <ele>953</ele>
+        <time>2025-09-19T09:51:51+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #262</name>
+        <desc>{"spd":45.77,"crs":169,"alt":953,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="48.00480336421" lon="2.0806958992054">
+        <ele>954</ele>
+        <time>2025-09-19T09:52:03+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #263</name>
+        <desc>{"spd":45.4,"crs":169,"alt":954,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="47.99998431471" lon="2.0819936692734">
+        <ele>954</ele>
+        <time>2025-09-19T09:52:15+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #264</name>
+        <desc>{"spd":45.45,"crs":170,"alt":954,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.995169875257" lon="2.0832515414824">
+        <ele>956</ele>
+        <time>2025-09-19T09:52:27+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #265</name>
+        <desc>{"spd":45.16,"crs":170,"alt":956,"ele":114}</desc>
+      </trkpt>
+      <trkpt lat="47.990370146044" lon="2.0844890456666">
+        <ele>956</ele>
+        <time>2025-09-19T09:52:39+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #266</name>
+        <desc>{"spd":45.39,"crs":171,"alt":956,"ele":118}</desc>
+      </trkpt>
+      <trkpt lat="47.985933311328" lon="2.0856024976839">
+        <ele>955</ele>
+        <time>2025-09-19T09:52:50+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #267</name>
+        <desc>{"spd":45.53,"crs":171,"alt":955,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="47.981482478835" lon="2.0867328811456">
+        <ele>954</ele>
+        <time>2025-09-19T09:53:01+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #268</name>
+        <desc>{"spd":45.63,"crs":170,"alt":954,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="47.977053062104" lon="2.0879290625472">
+        <ele>954</ele>
+        <time>2025-09-19T09:53:12+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #269</name>
+        <desc>{"spd":45.39,"crs":169,"alt":954,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.972250902139" lon="2.0892971567829">
+        <ele>954</ele>
+        <time>2025-09-19T09:53:24+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #270</name>
+        <desc>{"spd":45.25,"crs":169,"alt":954,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.967464583971" lon="2.0906650833805">
+        <ele>955</ele>
+        <time>2025-09-19T09:53:36+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #271</name>
+        <desc>{"spd":45.14,"crs":169,"alt":955,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.962678894445" lon="2.0920201856662">
+        <ele>954</ele>
+        <time>2025-09-19T09:53:48+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #272</name>
+        <desc>{"spd":44.94,"crs":169,"alt":954,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="47.957932306498" lon="2.0933776348849">
+        <ele>955</ele>
+        <time>2025-09-19T09:54:00+00:00</time>
+        <magvar>0.17</magvar>
+        <name>Point #273</name>
+        <desc>{"spd":44.77,"crs":169,"alt":955,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="47.953184251718" lon="2.0946735609342">
+        <ele>954</ele>
+        <time>2025-09-19T09:54:12+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #274</name>
+        <desc>{"spd":44.74,"crs":170,"alt":954,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.948434562467" lon="2.0958699937929">
+        <ele>954</ele>
+        <time>2025-09-19T09:54:24+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #275</name>
+        <desc>{"spd":44.41,"crs":171,"alt":954,"ele":113}</desc>
+      </trkpt>
+      <trkpt lat="47.943701427475" lon="2.0970629062523">
+        <ele>953</ele>
+        <time>2025-09-19T09:54:36+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #276</name>
+        <desc>{"spd":44.55,"crs":171,"alt":953,"ele":109}</desc>
+      </trkpt>
+      <trkpt lat="47.938970765144" lon="2.0982943754663">
+        <ele>954</ele>
+        <time>2025-09-19T09:54:48+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #277</name>
+        <desc>{"spd":44.56,"crs":170,"alt":954,"ele":111}</desc>
+      </trkpt>
+      <trkpt lat="47.934219902426" lon="2.0995949953814">
+        <ele>954</ele>
+        <time>2025-09-19T09:55:00+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #278</name>
+        <desc>{"spd":44.81,"crs":169,"alt":954,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.929473565936" lon="2.100928556176">
+        <ele>953</ele>
+        <time>2025-09-19T09:55:12+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #279</name>
+        <desc>{"spd":44.92,"crs":169,"alt":953,"ele":114}</desc>
+      </trkpt>
+      <trkpt lat="47.924703634389" lon="2.1022197045405">
+        <ele>954</ele>
+        <time>2025-09-19T09:55:24+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #280</name>
+        <desc>{"spd":44.89,"crs":170,"alt":954,"ele":113}</desc>
+      </trkpt>
+      <trkpt lat="47.919934247665" lon="2.1034203283508">
+        <ele>955</ele>
+        <time>2025-09-19T09:55:36+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #281</name>
+        <desc>{"spd":44.91,"crs":171,"alt":955,"ele":106}</desc>
+      </trkpt>
+      <trkpt lat="47.915129279762" lon="2.1045961417277">
+        <ele>955</ele>
+        <time>2025-09-19T09:55:48+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #282</name>
+        <desc>{"spd":45.29,"crs":171,"alt":955,"ele":103}</desc>
+      </trkpt>
+      <trkpt lat="47.91069822856" lon="2.1057529281844">
+        <ele>953</ele>
+        <time>2025-09-19T09:55:59+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #283</name>
+        <desc>{"spd":45.56,"crs":170,"alt":953,"ele":103}</desc>
+      </trkpt>
+      <trkpt lat="47.90588010107" lon="2.1070714853724">
+        <ele>955</ele>
+        <time>2025-09-19T09:56:11+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #284</name>
+        <desc>{"spd":45.22,"crs":169,"alt":955,"ele":104}</desc>
+      </trkpt>
+      <trkpt lat="47.90108179678" lon="2.1083911322077">
+        <ele>955</ele>
+        <time>2025-09-19T09:56:23+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #285</name>
+        <desc>{"spd":45.32,"crs":169,"alt":955,"ele":118}</desc>
+      </trkpt>
+      <trkpt lat="47.896269913807" lon="2.1097047440727">
+        <ele>955</ele>
+        <time>2025-09-19T09:56:35+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #286</name>
+        <desc>{"spd":45.38,"crs":170,"alt":955,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.891455725811" lon="2.1109642926623">
+        <ele>955</ele>
+        <time>2025-09-19T09:56:47+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #287</name>
+        <desc>{"spd":45.26,"crs":171,"alt":955,"ele":118}</desc>
+      </trkpt>
+      <trkpt lat="47.886630934708" lon="2.112200204285">
+        <ele>955</ele>
+        <time>2025-09-19T09:56:59+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #288</name>
+        <desc>{"spd":45.42,"crs":170,"alt":955,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.88218999286" lon="2.113379118966">
+        <ele>955</ele>
+        <time>2025-09-19T09:57:10+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #289</name>
+        <desc>{"spd":45.83,"crs":170,"alt":955,"ele":116}</desc>
+      </trkpt>
+      <trkpt lat="47.877710829534" lon="2.114536492156">
+        <ele>953</ele>
+        <time>2025-09-19T09:57:21+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #290</name>
+        <desc>{"spd":45.99,"crs":170,"alt":953,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.873237952635" lon="2.1156796161105">
+        <ele>954</ele>
+        <time>2025-09-19T09:57:32+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #291</name>
+        <desc>{"spd":45.73,"crs":171,"alt":954,"ele":93}</desc>
+      </trkpt>
+      <trkpt lat="47.868404402442" lon="2.1169065590968">
+        <ele>955</ele>
+        <time>2025-09-19T09:57:44+00:00</time>
+        <magvar>0.18</magvar>
+        <name>Point #292</name>
+        <desc>{"spd":45.34,"crs":170,"alt":955,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.863582838371" lon="2.1182196680476">
+        <ele>953</ele>
+        <time>2025-09-19T09:57:56+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #293</name>
+        <desc>{"spd":45.53,"crs":169,"alt":953,"ele":103}</desc>
+      </trkpt>
+      <trkpt lat="47.859140723057" lon="2.1194174420108">
+        <ele>954</ele>
+        <time>2025-09-19T09:58:07+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #294</name>
+        <desc>{"spd":45.68,"crs":170,"alt":954,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.854682849765" lon="2.120562242346">
+        <ele>953</ele>
+        <time>2025-09-19T09:58:18+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #295</name>
+        <desc>{"spd":45.71,"crs":171,"alt":953,"ele":103}</desc>
+      </trkpt>
+      <trkpt lat="47.850211146332" lon="2.1216517221202">
+        <ele>953</ele>
+        <time>2025-09-19T09:58:29+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #296</name>
+        <desc>{"spd":45.78,"crs":171,"alt":953,"ele":103}</desc>
+      </trkpt>
+      <trkpt lat="47.845750800378" lon="2.1227713767459">
+        <ele>953</ele>
+        <time>2025-09-19T09:58:40+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #297</name>
+        <desc>{"spd":45.86,"crs":170,"alt":953,"ele":102}</desc>
+      </trkpt>
+      <trkpt lat="47.841265141077" lon="2.1240144968053">
+        <ele>954</ele>
+        <time>2025-09-19T09:58:51+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #298</name>
+        <desc>{"spd":46.26,"crs":169,"alt":954,"ele":99}</desc>
+      </trkpt>
+      <trkpt lat="47.836774075448" lon="2.1253216546049">
+        <ele>953</ele>
+        <time>2025-09-19T09:59:02+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #299</name>
+        <desc>{"spd":46.23,"crs":169,"alt":953,"ele":99}</desc>
+      </trkpt>
+      <trkpt lat="47.832286194943" lon="2.1265993919243">
+        <ele>954</ele>
+        <time>2025-09-19T09:59:13+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #300</name>
+        <desc>{"spd":46.23,"crs":169,"alt":954,"ele":99}</desc>
+      </trkpt>
+      <trkpt lat="47.827792656652" lon="2.1278373990228">
+        <ele>953</ele>
+        <time>2025-09-19T09:59:24+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #301</name>
+        <desc>{"spd":46.14,"crs":169,"alt":953,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.823332771703" lon="2.1290783397873">
+        <ele>954</ele>
+        <time>2025-09-19T09:59:35+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #302</name>
+        <desc>{"spd":45.71,"crs":169,"alt":954,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.818888099909" lon="2.1303102280964">
+        <ele>955</ele>
+        <time>2025-09-19T09:59:46+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #303</name>
+        <desc>{"spd":45.8,"crs":169,"alt":955,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.814429597974" lon="2.131524849685">
+        <ele>955</ele>
+        <time>2025-09-19T09:59:57+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #304</name>
+        <desc>{"spd":45.73,"crs":170,"alt":955,"ele":102}</desc>
+      </trkpt>
+      <trkpt lat="47.809968958653" lon="2.1327011659761">
+        <ele>955</ele>
+        <time>2025-09-19T10:00:08+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #305</name>
+        <desc>{"spd":45.92,"crs":170,"alt":955,"ele":100}</desc>
+      </trkpt>
+      <trkpt lat="47.80550253582" lon="2.1338329743614">
+        <ele>955</ele>
+        <time>2025-09-19T10:00:19+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #306</name>
+        <desc>{"spd":45.62,"crs":171,"alt":955,"ele":106}</desc>
+      </trkpt>
+      <trkpt lat="47.801066790752" lon="2.1349387150278">
+        <ele>955</ele>
+        <time>2025-09-19T10:00:30+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #307</name>
+        <desc>{"spd":45.36,"crs":171,"alt":955,"ele":113}</desc>
+      </trkpt>
+      <trkpt lat="47.79624271211" lon="2.136117964985">
+        <ele>955</ele>
+        <time>2025-09-19T10:00:42+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #308</name>
+        <desc>{"spd":45.37,"crs":171,"alt":955,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="47.791810822718" lon="2.1372576523592">
+        <ele>956</ele>
+        <time>2025-09-19T10:00:53+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #309</name>
+        <desc>{"spd":45.55,"crs":170,"alt":956,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.787369755141" lon="2.1385138481875">
+        <ele>956</ele>
+        <time>2025-09-19T10:01:04+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #310</name>
+        <desc>{"spd":45.86,"crs":169,"alt":956,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="47.782899308994" lon="2.1397956926396">
+        <ele>955</ele>
+        <time>2025-09-19T10:01:15+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #311</name>
+        <desc>{"spd":46.01,"crs":169,"alt":955,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.778433724351" lon="2.1410737652352">
+        <ele>955</ele>
+        <time>2025-09-19T10:01:26+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #312</name>
+        <desc>{"spd":46.01,"crs":169,"alt":955,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.773978491358" lon="2.1423100121339">
+        <ele>955</ele>
+        <time>2025-09-19T10:01:37+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #313</name>
+        <desc>{"spd":45.73,"crs":169,"alt":955,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.769518983595" lon="2.1435141563435">
+        <ele>956</ele>
+        <time>2025-09-19T10:01:48+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #314</name>
+        <desc>{"spd":45.88,"crs":170,"alt":956,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="47.765033911027" lon="2.1447224076857">
+        <ele>955</ele>
+        <time>2025-09-19T10:01:59+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #315</name>
+        <desc>{"spd":46.17,"crs":170,"alt":955,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.760523818478" lon="2.1459039207568">
+        <ele>955</ele>
+        <time>2025-09-19T10:02:10+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #316</name>
+        <desc>{"spd":46.45,"crs":170,"alt":955,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="47.755979276307" lon="2.1470420155694">
+        <ele>954</ele>
+        <time>2025-09-19T10:02:21+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #317</name>
+        <desc>{"spd":46.49,"crs":171,"alt":954,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="47.751488420225" lon="2.1482124645283">
+        <ele>954</ele>
+        <time>2025-09-19T10:02:32+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #318</name>
+        <desc>{"spd":45.79,"crs":170,"alt":954,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.747056027919" lon="2.1494097355773">
+        <ele>955</ele>
+        <time>2025-09-19T10:02:43+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #319</name>
+        <desc>{"spd":45.4,"crs":169,"alt":955,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.742245108865" lon="2.1507074218263">
+        <ele>956</ele>
+        <time>2025-09-19T10:02:55+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #320</name>
+        <desc>{"spd":45.29,"crs":170,"alt":956,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="47.737426729917" lon="2.152001587676">
+        <ele>956</ele>
+        <time>2025-09-19T10:03:07+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #321</name>
+        <desc>{"spd":45.38,"crs":170,"alt":956,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.732605207756" lon="2.1532781515291">
+        <ele>956</ele>
+        <time>2025-09-19T10:03:19+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #322</name>
+        <desc>{"spd":45.47,"crs":170,"alt":956,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.727788756646" lon="2.1545753348639">
+        <ele>956</ele>
+        <time>2025-09-19T10:03:31+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #323</name>
+        <desc>{"spd":45.27,"crs":170,"alt":956,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.722992296375" lon="2.15586807579">
+        <ele>957</ele>
+        <time>2025-09-19T10:03:43+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #324</name>
+        <desc>{"spd":45.11,"crs":169,"alt":957,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="47.718217545233" lon="2.1571900695582">
+        <ele>956</ele>
+        <time>2025-09-19T10:03:55+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #325</name>
+        <desc>{"spd":44.94,"crs":170,"alt":956,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.713449122429" lon="2.158479206266">
+        <ele>957</ele>
+        <time>2025-09-19T10:04:07+00:00</time>
+        <magvar>0.19</magvar>
+        <name>Point #326</name>
+        <desc>{"spd":45.06,"crs":170,"alt":957,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.708655805371" lon="2.1597892977317">
+        <ele>954</ele>
+        <time>2025-09-19T10:04:18+00:00</time>
+        <magvar>0.2</magvar>
+        <name>Point #327</name>
+        <desc>{"spd":45.27,"crs":169,"alt":954,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.704166541852" lon="2.1609848085811">
+        <ele>943</ele>
+        <time>2025-09-19T10:04:30+00:00</time>
+        <magvar>0.21</magvar>
+        <name>Point #328</name>
+        <desc>{"spd":46.76,"crs":171,"alt":943,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="47.699559428774" lon="2.1620488073697">
+        <ele>931</ele>
+        <time>2025-09-19T10:04:41+00:00</time>
+        <magvar>0.23</magvar>
+        <name>Point #329</name>
+        <desc>{"spd":47.43,"crs":172,"alt":931,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="47.694885595746" lon="2.163114650177">
+        <ele>919</ele>
+        <time>2025-09-19T10:04:52+00:00</time>
+        <magvar>0.25</magvar>
+        <name>Point #330</name>
+        <desc>{"spd":48.12,"crs":171,"alt":919,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.69016402778" lon="2.1643203031292">
+        <ele>908</ele>
+        <time>2025-09-19T10:05:03+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #331</name>
+        <desc>{"spd":48.7,"crs":170,"alt":908,"ele":125}</desc>
+      </trkpt>
+      <trkpt lat="47.685416727371" lon="2.1655845455845">
+        <ele>896</ele>
+        <time>2025-09-19T10:05:14+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #332</name>
+        <desc>{"spd":48.85,"crs":169,"alt":896,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.680671899624" lon="2.1668900270035">
+        <ele>887</ele>
+        <time>2025-09-19T10:05:25+00:00</time>
+        <magvar>0.3</magvar>
+        <name>Point #333</name>
+        <desc>{"spd":48.51,"crs":169,"alt":887,"ele":134}</desc>
+      </trkpt>
+      <trkpt lat="47.676077149853" lon="2.1681455522796">
+        <ele>891</ele>
+        <time>2025-09-19T10:05:36+00:00</time>
+        <magvar>0.3</magvar>
+        <name>Point #334</name>
+        <desc>{"spd":46.38,"crs":169,"alt":891,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="47.671652887992" lon="2.1693674661239">
+        <ele>894</ele>
+        <time>2025-09-19T10:05:47+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #335</name>
+        <desc>{"spd":44.89,"crs":169,"alt":894,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="47.66704095532" lon="2.1707163658013">
+        <ele>903</ele>
+        <time>2025-09-19T10:05:59+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #336</name>
+        <desc>{"spd":42.94,"crs":168,"alt":903,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="47.662564474202" lon="2.1720234397819">
+        <ele>913</ele>
+        <time>2025-09-19T10:06:11+00:00</time>
+        <magvar>0.26</magvar>
+        <name>Point #337</name>
+        <desc>{"spd":41.91,"crs":169,"alt":913,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="47.658110456586" lon="2.1731402445605">
+        <ele>915</ele>
+        <time>2025-09-19T10:06:22+00:00</time>
+        <magvar>0.26</magvar>
+        <name>Point #338</name>
+        <desc>{"spd":42.41,"crs":171,"alt":915,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="47.653525262184" lon="2.174188233914">
+        <ele>914</ele>
+        <time>2025-09-19T10:06:35+00:00</time>
+        <magvar>0.26</magvar>
+        <name>Point #339</name>
+        <desc>{"spd":43.39,"crs":171,"alt":914,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.648864504926" lon="2.1752767078599">
+        <ele>914</ele>
+        <time>2025-09-19T10:06:47+00:00</time>
+        <magvar>0.26</magvar>
+        <name>Point #340</name>
+        <desc>{"spd":43.93,"crs":171,"alt":914,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.644167663574" lon="2.1764034032842">
+        <ele>915</ele>
+        <time>2025-09-19T10:06:59+00:00</time>
+        <magvar>0.26</magvar>
+        <name>Point #341</name>
+        <desc>{"spd":44.32,"crs":170,"alt":915,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.639418141961" lon="2.1776036079993">
+        <ele>913</ele>
+        <time>2025-09-19T10:07:11+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #342</name>
+        <desc>{"spd":44.96,"crs":171,"alt":913,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.634613215968" lon="2.1787782479098">
+        <ele>913</ele>
+        <time>2025-09-19T10:07:23+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #343</name>
+        <desc>{"spd":45.21,"crs":171,"alt":913,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="47.629810888365" lon="2.1800463460406">
+        <ele>911</ele>
+        <time>2025-09-19T10:07:35+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #344</name>
+        <desc>{"spd":45.07,"crs":169,"alt":911,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="47.625080770857" lon="2.1814985945841">
+        <ele>914</ele>
+        <time>2025-09-19T10:07:47+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #345</name>
+        <desc>{"spd":44.63,"crs":168,"alt":914,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="47.620347635865" lon="2.1829479094615">
+        <ele>912</ele>
+        <time>2025-09-19T10:07:59+00:00</time>
+        <magvar>0.27</magvar>
+        <name>Point #346</name>
+        <desc>{"spd":45.17,"crs":169,"alt":912,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.615896635733" lon="2.1841031033566">
+        <ele>906</ele>
+        <time>2025-09-19T10:08:10+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #347</name>
+        <desc>{"spd":45.97,"crs":171,"alt":906,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.611370701387" lon="2.1851377654841">
+        <ele>902</ele>
+        <time>2025-09-19T10:08:21+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #348</name>
+        <desc>{"spd":46.35,"crs":172,"alt":902,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="47.606877540283" lon="2.1861746907255">
+        <ele>902</ele>
+        <time>2025-09-19T10:08:31+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #349</name>
+        <desc>{"spd":45.76,"crs":171,"alt":902,"ele":124}</desc>
+      </trkpt>
+      <trkpt lat="47.602450554303" lon="2.187381181868">
+        <ele>903</ele>
+        <time>2025-09-19T10:08:43+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #350</name>
+        <desc>{"spd":45.23,"crs":170,"alt":903,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.597680077932" lon="2.1886643674245">
+        <ele>904</ele>
+        <time>2025-09-19T10:08:55+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #351</name>
+        <desc>{"spd":44.82,"crs":169,"alt":904,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.592921084769" lon="2.1899994369617">
+        <ele>905</ele>
+        <time>2025-09-19T10:09:07+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #352</name>
+        <desc>{"spd":44.96,"crs":169,"alt":905,"ele":128}</desc>
+      </trkpt>
+      <trkpt lat="47.588148512922" lon="2.1912839636227">
+        <ele>903</ele>
+        <time>2025-09-19T10:09:19+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #353</name>
+        <desc>{"spd":45.01,"crs":170,"alt":903,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.583387927197" lon="2.1925515588393">
+        <ele>905</ele>
+        <time>2025-09-19T10:09:31+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #354</name>
+        <desc>{"spd":44.67,"crs":170,"alt":905,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.57864213553" lon="2.1937106084099">
+        <ele>906</ele>
+        <time>2025-09-19T10:09:43+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #355</name>
+        <desc>{"spd":44.54,"crs":171,"alt":906,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.573910299733" lon="2.1948692388853">
+        <ele>905</ele>
+        <time>2025-09-19T10:09:55+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #356</name>
+        <desc>{"spd":44.54,"crs":171,"alt":905,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="47.569166142538" lon="2.1960740536472">
+        <ele>905</ele>
+        <time>2025-09-19T10:10:07+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #357</name>
+        <desc>{"spd":44.58,"crs":170,"alt":905,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.564429738603" lon="2.1973481867483">
+        <ele>905</ele>
+        <time>2025-09-19T10:10:19+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #358</name>
+        <desc>{"spd":44.57,"crs":169,"alt":905,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="47.559717851735" lon="2.198718963193">
+        <ele>905</ele>
+        <time>2025-09-19T10:10:30+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #359</name>
+        <desc>{"spd":44.64,"crs":168,"alt":905,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.554974448911" lon="2.2001296374967">
+        <ele>907</ele>
+        <time>2025-09-19T10:10:42+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #360</name>
+        <desc>{"spd":44.97,"crs":169,"alt":907,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.550162398301" lon="2.2013174369952">
+        <ele>907</ele>
+        <time>2025-09-19T10:10:54+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #361</name>
+        <desc>{"spd":45.39,"crs":171,"alt":907,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.545716930225" lon="2.2023306414505">
+        <ele>906</ele>
+        <time>2025-09-19T10:11:06+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #362</name>
+        <desc>{"spd":45.52,"crs":172,"alt":906,"ele":131}</desc>
+      </trkpt>
+      <trkpt lat="47.54087755461" lon="2.2034150920829">
+        <ele>905</ele>
+        <time>2025-09-19T10:11:18+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #363</name>
+        <desc>{"spd":45.26,"crs":171,"alt":905,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.536081932529" lon="2.2046055737903">
+        <ele>905</ele>
+        <time>2025-09-19T10:11:30+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #364</name>
+        <desc>{"spd":44.92,"crs":169,"alt":905,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.531312671534" lon="2.2059431578985">
+        <ele>907</ele>
+        <time>2025-09-19T10:11:42+00:00</time>
+        <magvar>0.28</magvar>
+        <name>Point #365</name>
+        <desc>{"spd":45.01,"crs":169,"alt":907,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.526539345316" lon="2.2073260042837">
+        <ele>906</ele>
+        <time>2025-09-19T10:11:54+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #366</name>
+        <desc>{"spd":45.17,"crs":169,"alt":906,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.521733162038" lon="2.2087185736766">
+        <ele>903</ele>
+        <time>2025-09-19T10:12:06+00:00</time>
+        <magvar>0.29</magvar>
+        <name>Point #367</name>
+        <desc>{"spd":45.74,"crs":169,"alt":903,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="47.517237570181" lon="2.2098524775377">
+        <ele>897</ele>
+        <time>2025-09-19T10:12:17+00:00</time>
+        <magvar>0.3</magvar>
+        <name>Point #368</name>
+        <desc>{"spd":46.43,"crs":171,"alt":897,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="47.512688166506" lon="2.210968611764">
+        <ele>891</ele>
+        <time>2025-09-19T10:12:28+00:00</time>
+        <magvar>0.31</magvar>
+        <name>Point #369</name>
+        <desc>{"spd":46.74,"crs":170,"alt":891,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="47.508123801134" lon="2.2121745161733">
+        <ele>884</ele>
+        <time>2025-09-19T10:12:38+00:00</time>
+        <magvar>0.32</magvar>
+        <name>Point #370</name>
+        <desc>{"spd":46.9,"crs":169,"alt":884,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="47.503576660573" lon="2.2134597133866">
+        <ele>877</ele>
+        <time>2025-09-19T10:12:49+00:00</time>
+        <magvar>0.33</magvar>
+        <name>Point #371</name>
+        <desc>{"spd":46.76,"crs":169,"alt":877,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="47.499052695974" lon="2.2147209383568">
+        <ele>873</ele>
+        <time>2025-09-19T10:13:01+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #372</name>
+        <desc>{"spd":46.3,"crs":169,"alt":873,"ele":136}</desc>
+      </trkpt>
+      <trkpt lat="47.494616489902" lon="2.2159154433778">
+        <ele>876</ele>
+        <time>2025-09-19T10:13:12+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #373</name>
+        <desc>{"spd":45.11,"crs":170,"alt":876,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.489857245281" lon="2.2171392850598">
+        <ele>875</ele>
+        <time>2025-09-19T10:13:24+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #374</name>
+        <desc>{"spd":44.63,"crs":171,"alt":875,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="47.485120464161" lon="2.2183088120094">
+        <ele>876</ele>
+        <time>2025-09-19T10:13:36+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #375</name>
+        <desc>{"spd":44.68,"crs":171,"alt":876,"ele":143}</desc>
+      </trkpt>
+      <trkpt lat="47.480335068002" lon="2.219497198241">
+        <ele>875</ele>
+        <time>2025-09-19T10:13:48+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #376</name>
+        <desc>{"spd":45.3,"crs":170,"alt":875,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.475501098714" lon="2.2207332775017">
+        <ele>874</ele>
+        <time>2025-09-19T10:14:00+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #377</name>
+        <desc>{"spd":45.43,"crs":170,"alt":874,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="47.470703967891" lon="2.2220208216479">
+        <ele>875</ele>
+        <time>2025-09-19T10:14:12+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #378</name>
+        <desc>{"spd":45.03,"crs":169,"alt":875,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.465944807089" lon="2.2233760077527">
+        <ele>875</ele>
+        <time>2025-09-19T10:14:24+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #379</name>
+        <desc>{"spd":44.92,"crs":169,"alt":875,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.461161548316" lon="2.2246951516738">
+        <ele>875</ele>
+        <time>2025-09-19T10:14:36+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #380</name>
+        <desc>{"spd":45.22,"crs":170,"alt":875,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.456366722516" lon="2.2259135451189">
+        <ele>874</ele>
+        <time>2025-09-19T10:14:47+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #381</name>
+        <desc>{"spd":45.21,"crs":171,"alt":874,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="47.451546834826" lon="2.2270834911635">
+        <ele>874</ele>
+        <time>2025-09-19T10:15:00+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #382</name>
+        <desc>{"spd":45.28,"crs":171,"alt":874,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.446721834175" lon="2.2282628249398">
+        <ele>874</ele>
+        <time>2025-09-19T10:15:12+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #383</name>
+        <desc>{"spd":45.29,"crs":171,"alt":874,"ele":141}</desc>
+      </trkpt>
+      <trkpt lat="47.441914351701" lon="2.229484319689">
+        <ele>875</ele>
+        <time>2025-09-19T10:15:24+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #384</name>
+        <desc>{"spd":45.11,"crs":170,"alt":875,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.437131260566" lon="2.2307913936695">
+        <ele>875</ele>
+        <time>2025-09-19T10:15:36+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #385</name>
+        <desc>{"spd":45.17,"crs":169,"alt":875,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="47.432341128632" lon="2.2321350127479">
+        <ele>874</ele>
+        <time>2025-09-19T10:15:48+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #386</name>
+        <desc>{"spd":45.17,"crs":169,"alt":874,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.427544458813" lon="2.2334789671025">
+        <ele>874</ele>
+        <time>2025-09-19T10:16:00+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #387</name>
+        <desc>{"spd":45.33,"crs":169,"alt":874,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.422718578062" lon="2.234706580641">
+        <ele>875</ele>
+        <time>2025-09-19T10:16:12+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #388</name>
+        <desc>{"spd":45.45,"crs":171,"alt":875,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.418275959834" lon="2.2357580903938">
+        <ele>876</ele>
+        <time>2025-09-19T10:16:23+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #389</name>
+        <desc>{"spd":45.5,"crs":171,"alt":876,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="47.413829569749" lon="2.2368430439404">
+        <ele>876</ele>
+        <time>2025-09-19T10:16:34+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #390</name>
+        <desc>{"spd":45.58,"crs":171,"alt":876,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.409386574335" lon="2.2379502933493">
+        <ele>875</ele>
+        <time>2025-09-19T10:16:45+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #391</name>
+        <desc>{"spd":45.49,"crs":170,"alt":875,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.404562328055" lon="2.2392507456264">
+        <ele>876</ele>
+        <time>2025-09-19T10:16:57+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #392</name>
+        <desc>{"spd":45.53,"crs":169,"alt":876,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="47.40012457133" lon="2.2404579911402">
+        <ele>876</ele>
+        <time>2025-09-19T10:17:08+00:00</time>
+        <magvar>0.34</magvar>
+        <name>Point #393</name>
+        <desc>{"spd":45.71,"crs":169,"alt":876,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="47.395680318631" lon="2.2416903823635">
+        <ele>875</ele>
+        <time>2025-09-19T10:17:19+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #394</name>
+        <desc>{"spd":45.66,"crs":169,"alt":875,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.391248345419" lon="2.242920510473">
+        <ele>875</ele>
+        <time>2025-09-19T10:17:30+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #395</name>
+        <desc>{"spd":45.67,"crs":169,"alt":875,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="47.386802877344" lon="2.24412314594">
+        <ele>876</ele>
+        <time>2025-09-19T10:17:41+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #396</name>
+        <desc>{"spd":45.55,"crs":170,"alt":876,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="47.381972344636" lon="2.245354615154">
+        <ele>876</ele>
+        <time>2025-09-19T10:17:53+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #397</name>
+        <desc>{"spd":45.41,"crs":171,"alt":876,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.377154049508" lon="2.2465092223159">
+        <ele>875</ele>
+        <time>2025-09-19T10:18:05+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #398</name>
+        <desc>{"spd":45.2,"crs":171,"alt":875,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.372350464619" lon="2.2477215807906">
+        <ele>875</ele>
+        <time>2025-09-19T10:18:17+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #399</name>
+        <desc>{"spd":45.16,"crs":170,"alt":875,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.367550274401" lon="2.2489873319885">
+        <ele>876</ele>
+        <time>2025-09-19T10:18:29+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #400</name>
+        <desc>{"spd":45.11,"crs":170,"alt":876,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.362782270692" lon="2.2502984292826">
+        <ele>876</ele>
+        <time>2025-09-19T10:18:41+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #401</name>
+        <desc>{"spd":44.93,"crs":169,"alt":876,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="47.358013303063" lon="2.251605000349">
+        <ele>877</ele>
+        <time>2025-09-19T10:18:53+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #402</name>
+        <desc>{"spd":44.91,"crs":169,"alt":877,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.353231385394" lon="2.252886677163">
+        <ele>875</ele>
+        <time>2025-09-19T10:19:05+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #403</name>
+        <desc>{"spd":45.05,"crs":170,"alt":875,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.348439325623" lon="2.2540642507395">
+        <ele>876</ele>
+        <time>2025-09-19T10:19:17+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #404</name>
+        <desc>{"spd":45.04,"crs":171,"alt":876,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="47.343652127355" lon="2.2552370466313">
+        <ele>875</ele>
+        <time>2025-09-19T10:19:29+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #405</name>
+        <desc>{"spd":44.94,"crs":171,"alt":875,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="47.338878759227" lon="2.2564155422172">
+        <ele>875</ele>
+        <time>2025-09-19T10:19:41+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #406</name>
+        <desc>{"spd":44.77,"crs":170,"alt":875,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.334128986157" lon="2.2576273139587">
+        <ele>876</ele>
+        <time>2025-09-19T10:19:53+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #407</name>
+        <desc>{"spd":44.57,"crs":170,"alt":876,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.32940054503" lon="2.2588835936061">
+        <ele>877</ele>
+        <time>2025-09-19T10:20:05+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #408</name>
+        <desc>{"spd":44.5,"crs":169,"alt":877,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="47.324692974842" lon="2.2601907514057">
+        <ele>877</ele>
+        <time>2025-09-19T10:20:17+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #409</name>
+        <desc>{"spd":44.3,"crs":169,"alt":877,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="47.320010634183" lon="2.2614938858918">
+        <ele>876</ele>
+        <time>2025-09-19T10:20:29+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #410</name>
+        <desc>{"spd":44.04,"crs":169,"alt":876,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="47.315339148089" lon="2.2627086751184">
+        <ele>877</ele>
+        <time>2025-09-19T10:20:41+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #411</name>
+        <desc>{"spd":43.97,"crs":171,"alt":877,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="47.310657980896" lon="2.2638710774502">
+        <ele>876</ele>
+        <time>2025-09-19T10:20:53+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #412</name>
+        <desc>{"spd":44.07,"crs":170,"alt":876,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="47.305968012705" lon="2.2650507465026">
+        <ele>876</ele>
+        <time>2025-09-19T10:21:05+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #413</name>
+        <desc>{"spd":44.08,"crs":170,"alt":876,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.301273518286" lon="2.2662760969273">
+        <ele>876</ele>
+        <time>2025-09-19T10:21:17+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #414</name>
+        <desc>{"spd":44.26,"crs":170,"alt":876,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.296591554812" lon="2.2675550077132">
+        <ele>876</ele>
+        <time>2025-09-19T10:21:29+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #415</name>
+        <desc>{"spd":44.28,"crs":169,"alt":876,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="47.291905987121" lon="2.2688580583802">
+        <ele>875</ele>
+        <time>2025-09-19T10:21:41+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #416</name>
+        <desc>{"spd":44.14,"crs":170,"alt":875,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="47.287216396115" lon="2.2700409963748">
+        <ele>875</ele>
+        <time>2025-09-19T10:21:53+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #417</name>
+        <desc>{"spd":44.12,"crs":171,"alt":875,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.282507652461" lon="2.271111784505">
+        <ele>876</ele>
+        <time>2025-09-19T10:22:05+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #418</name>
+        <desc>{"spd":44.01,"crs":172,"alt":876,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="47.277803896039" lon="2.272158516573">
+        <ele>876</ele>
+        <time>2025-09-19T10:22:17+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #419</name>
+        <desc>{"spd":44.24,"crs":171,"alt":876,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="47.273076586469" lon="2.2733557876221">
+        <ele>876</ele>
+        <time>2025-09-19T10:22:29+00:00</time>
+        <magvar>0.35</magvar>
+        <name>Point #420</name>
+        <desc>{"spd":44.55,"crs":169,"alt":876,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="47.268356485336" lon="2.2747240494958">
+        <ele>875</ele>
+        <time>2025-09-19T10:22:41+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #421</name>
+        <desc>{"spd":44.68,"crs":168,"alt":875,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="47.263620793863" lon="2.2761032078436">
+        <ele>874</ele>
+        <time>2025-09-19T10:22:53+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #422</name>
+        <desc>{"spd":44.75,"crs":169,"alt":874,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.258885228119" lon="2.2774024866543">
+        <ele>874</ele>
+        <time>2025-09-19T10:23:05+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #423</name>
+        <desc>{"spd":44.64,"crs":169,"alt":874,"ele":180}</desc>
+      </trkpt>
+      <trkpt lat="47.254147734537" lon="2.2786372248105">
+        <ele>874</ele>
+        <time>2025-09-19T10:23:16+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #424</name>
+        <desc>{"spd":44.54,"crs":171,"alt":874,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="47.249416066378" lon="2.2797868028304">
+        <ele>875</ele>
+        <time>2025-09-19T10:23:29+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #425</name>
+        <desc>{"spd":44.37,"crs":171,"alt":875,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="47.244691019922" lon="2.280927328395">
+        <ele>876</ele>
+        <time>2025-09-19T10:23:41+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #426</name>
+        <desc>{"spd":44.38,"crs":171,"alt":876,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="47.239947239912" lon="2.282124683263">
+        <ele>875</ele>
+        <time>2025-09-19T10:23:53+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #427</name>
+        <desc>{"spd":44.72,"crs":170,"alt":875,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="47.235188079111" lon="2.2833679709605">
+        <ele>874</ele>
+        <time>2025-09-19T10:24:05+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #428</name>
+        <desc>{"spd":44.8,"crs":169,"alt":874,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="47.230437300212" lon="2.2846543416402">
+        <ele>874</ele>
+        <time>2025-09-19T10:24:17+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #429</name>
+        <desc>{"spd":44.66,"crs":169,"alt":874,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="47.22570588351" lon="2.2859677020482">
+        <ele>874</ele>
+        <time>2025-09-19T10:24:29+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #430</name>
+        <desc>{"spd":44.63,"crs":169,"alt":874,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="47.220968641385" lon="2.2872790507994">
+        <ele>874</ele>
+        <time>2025-09-19T10:24:41+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #431</name>
+        <desc>{"spd":44.79,"crs":170,"alt":874,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="47.216201685413" lon="2.2884764056674">
+        <ele>874</ele>
+        <time>2025-09-19T10:24:53+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #432</name>
+        <desc>{"spd":44.76,"crs":171,"alt":874,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="47.211432424418" lon="2.2895737644306">
+        <ele>874</ele>
+        <time>2025-09-19T10:25:05+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #433</name>
+        <desc>{"spd":44.85,"crs":171,"alt":874,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="47.206657128453" lon="2.2907182294897">
+        <ele>874</ele>
+        <time>2025-09-19T10:25:17+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #434</name>
+        <desc>{"spd":44.81,"crs":171,"alt":874,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="47.201911504424" lon="2.2919217869661">
+        <ele>874</ele>
+        <time>2025-09-19T10:25:29+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #435</name>
+        <desc>{"spd":44.45,"crs":170,"alt":874,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="47.197184865407" lon="2.2931363247356">
+        <ele>874</ele>
+        <time>2025-09-19T10:25:41+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #436</name>
+        <desc>{"spd":44.47,"crs":170,"alt":874,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.192460950508" lon="2.2944257129005">
+        <ele>873</ele>
+        <time>2025-09-19T10:25:53+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #437</name>
+        <desc>{"spd":44.57,"crs":169,"alt":873,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="47.187748937912" lon="2.2957865986994">
+        <ele>874</ele>
+        <time>2025-09-19T10:26:05+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #438</name>
+        <desc>{"spd":44.43,"crs":169,"alt":874,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="47.18304254119" lon="2.2970838658533">
+        <ele>875</ele>
+        <time>2025-09-19T10:26:17+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #439</name>
+        <desc>{"spd":44.34,"crs":169,"alt":875,"ele":159}</desc>
+      </trkpt>
+      <trkpt lat="47.178301694847" lon="2.2982730064563">
+        <ele>875</ele>
+        <time>2025-09-19T10:26:29+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #440</name>
+        <desc>{"spd":44.74,"crs":171,"alt":875,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="47.173513909846" lon="2.2994010429851">
+        <ele>875</ele>
+        <time>2025-09-19T10:26:41+00:00</time>
+        <magvar>0.36</magvar>
+        <name>Point #441</name>
+        <desc>{"spd":44.94,"crs":171,"alt":875,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="47.168735596395" lon="2.3005657922498">
+        <ele>874</ele>
+        <time>2025-09-19T10:26:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #442</name>
+        <desc>{"spd":44.88,"crs":171,"alt":874,"ele":138}</desc>
+      </trkpt>
+      <trkpt lat="47.163968430876" lon="2.3017985187492">
+        <ele>874</ele>
+        <time>2025-09-19T10:27:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #443</name>
+        <desc>{"spd":44.78,"crs":170,"alt":874,"ele":139}</desc>
+      </trkpt>
+      <trkpt lat="47.159225698604" lon="2.3030818719438">
+        <ele>874</ele>
+        <time>2025-09-19T10:27:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #444</name>
+        <desc>{"spd":44.86,"crs":169,"alt":874,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.154466956898" lon="2.3044246528319">
+        <ele>873</ele>
+        <time>2025-09-19T10:27:29+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #445</name>
+        <desc>{"spd":44.86,"crs":169,"alt":873,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.149725440002" lon="2.3057342413834">
+        <ele>874</ele>
+        <time>2025-09-19T10:27:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #446</name>
+        <desc>{"spd":44.58,"crs":170,"alt":874,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="47.144984048835" lon="2.3069334402702">
+        <ele>874</ele>
+        <time>2025-09-19T10:27:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #447</name>
+        <desc>{"spd":44.57,"crs":171,"alt":874,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="47.140251961581" lon="2.3080486524872">
+        <ele>875</ele>
+        <time>2025-09-19T10:28:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #448</name>
+        <desc>{"spd":44.31,"crs":171,"alt":875,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.135536344766" lon="2.3091737553499">
+        <ele>875</ele>
+        <time>2025-09-19T10:28:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #449</name>
+        <desc>{"spd":44.28,"crs":171,"alt":875,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.130837659395" lon="2.3103518318406">
+        <ele>874</ele>
+        <time>2025-09-19T10:28:29+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #450</name>
+        <desc>{"spd":44.25,"crs":170,"alt":874,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.126130634031" lon="2.3115639388583">
+        <ele>873</ele>
+        <time>2025-09-19T10:28:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #451</name>
+        <desc>{"spd":44.32,"crs":170,"alt":873,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="47.121417908973" lon="2.3128171172015">
+        <ele>873</ele>
+        <time>2025-09-19T10:28:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #452</name>
+        <desc>{"spd":44.36,"crs":169,"alt":873,"ele":153}</desc>
+      </trkpt>
+      <trkpt lat="47.116734897762" lon="2.3140878975413">
+        <ele>874</ele>
+        <time>2025-09-19T10:29:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #453</name>
+        <desc>{"spd":43.98,"crs":169,"alt":874,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.112087551548" lon="2.3153984081022">
+        <ele>874</ele>
+        <time>2025-09-19T10:29:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #454</name>
+        <desc>{"spd":43.74,"crs":169,"alt":874,"ele":142}</desc>
+      </trkpt>
+      <trkpt lat="47.107461788735" lon="2.3166788276307">
+        <ele>874</ele>
+        <time>2025-09-19T10:29:28+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #455</name>
+        <desc>{"spd":43.58,"crs":170,"alt":874,"ele":132}</desc>
+      </trkpt>
+      <trkpt lat="47.102820477492" lon="2.3178131505869">
+        <ele>876</ele>
+        <time>2025-09-19T10:29:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #456</name>
+        <desc>{"spd":43.67,"crs":171,"alt":876,"ele":117}</desc>
+      </trkpt>
+      <trkpt lat="47.098151338331" lon="2.3189083300553">
+        <ele>876</ele>
+        <time>2025-09-19T10:29:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #457</name>
+        <desc>{"spd":43.95,"crs":171,"alt":876,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="47.093465351543" lon="2.3200371209554">
+        <ele>877</ele>
+        <time>2025-09-19T10:30:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #458</name>
+        <desc>{"spd":44.1,"crs":170,"alt":877,"ele":120}</desc>
+      </trkpt>
+      <trkpt lat="47.08878074777" lon="2.3212395049653">
+        <ele>875</ele>
+        <time>2025-09-19T10:30:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #459</name>
+        <desc>{"spd":44.08,"crs":170,"alt":875,"ele":121}</desc>
+      </trkpt>
+      <trkpt lat="47.084129252515" lon="2.3224767576925">
+        <ele>875</ele>
+        <time>2025-09-19T10:30:29+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #460</name>
+        <desc>{"spd":43.55,"crs":169,"alt":875,"ele":123}</desc>
+      </trkpt>
+      <trkpt lat="47.079513464167" lon="2.3237358033679">
+        <ele>876</ele>
+        <time>2025-09-19T10:30:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #461</name>
+        <desc>{"spd":43.57,"crs":169,"alt":876,"ele":127}</desc>
+      </trkpt>
+      <trkpt lat="47.074876218147" lon="2.3249853774927">
+        <ele>877</ele>
+        <time>2025-09-19T10:30:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #462</name>
+        <desc>{"spd":43.7,"crs":170,"alt":877,"ele":130}</desc>
+      </trkpt>
+      <trkpt lat="47.070224722891" lon="2.326178122314">
+        <ele>877</ele>
+        <time>2025-09-19T10:31:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #463</name>
+        <desc>{"spd":43.85,"crs":171,"alt":877,"ele":135}</desc>
+      </trkpt>
+      <trkpt lat="47.065553446344" lon="2.3273034766338">
+        <ele>877</ele>
+        <time>2025-09-19T10:31:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #464</name>
+        <desc>{"spd":43.84,"crs":171,"alt":877,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="47.060895329385" lon="2.3284533899299">
+        <ele>878</ele>
+        <time>2025-09-19T10:31:29+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #465</name>
+        <desc>{"spd":43.79,"crs":170,"alt":878,"ele":146}</desc>
+      </trkpt>
+      <trkpt lat="47.056251461661" lon="2.3296874575339">
+        <ele>877</ele>
+        <time>2025-09-19T10:31:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #466</name>
+        <desc>{"spd":43.7,"crs":169,"alt":877,"ele":149}</desc>
+      </trkpt>
+      <trkpt lat="47.051627123772" lon="2.3309338465355">
+        <ele>877</ele>
+        <time>2025-09-19T10:31:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #467</name>
+        <desc>{"spd":43.49,"crs":170,"alt":877,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="47.04701778949" lon="2.3321320395938">
+        <ele>878</ele>
+        <time>2025-09-19T10:32:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #468</name>
+        <desc>{"spd":43.32,"crs":170,"alt":878,"ele":157}</desc>
+      </trkpt>
+      <trkpt lat="47.042398983656" lon="2.3332697153113">
+        <ele>878</ele>
+        <time>2025-09-19T10:32:17+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #469</name>
+        <desc>{"spd":43.47,"crs":171,"alt":878,"ele":155}</desc>
+      </trkpt>
+      <trkpt lat="47.037763958841" lon="2.3343721032164">
+        <ele>877</ele>
+        <time>2025-09-19T10:32:29+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #470</name>
+        <desc>{"spd":43.54,"crs":171,"alt":877,"ele":159}</desc>
+      </trkpt>
+      <trkpt lat="47.033143979541" lon="2.335541630166">
+        <ele>877</ele>
+        <time>2025-09-19T10:32:41+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #471</name>
+        <desc>{"spd":43.28,"crs":170,"alt":877,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.028584182306" lon="2.3367817327402">
+        <ele>877</ele>
+        <time>2025-09-19T10:32:53+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #472</name>
+        <desc>{"spd":42.69,"crs":169,"alt":877,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="47.024056655399" lon="2.3380344081692">
+        <ele>878</ele>
+        <time>2025-09-19T10:33:05+00:00</time>
+        <magvar>0.37</magvar>
+        <name>Point #473</name>
+        <desc>{"spd":42.78,"crs":170,"alt":878,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="47.019397784068" lon="2.3392752651147">
+        <ele>867</ele>
+        <time>2025-09-19T10:33:17+00:00</time>
+        <magvar>0.39</magvar>
+        <name>Point #474</name>
+        <desc>{"spd":44.95,"crs":170,"alt":867,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="47.014903449497" lon="2.3403775692008">
+        <ele>845</ele>
+        <time>2025-09-19T10:33:28+00:00</time>
+        <magvar>0.42</magvar>
+        <name>Point #475</name>
+        <desc>{"spd":47,"crs":171,"alt":845,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="47.010257779664" lon="2.3414481896929">
+        <ele>823</ele>
+        <time>2025-09-19T10:33:38+00:00</time>
+        <magvar>0.46</magvar>
+        <name>Point #476</name>
+        <desc>{"spd":47.88,"crs":171,"alt":823,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="47.005530721552" lon="2.3425894696287">
+        <ele>799</ele>
+        <time>2025-09-19T10:33:49+00:00</time>
+        <magvar>0.5</magvar>
+        <name>Point #477</name>
+        <desc>{"spd":48.82,"crs":170,"alt":799,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="47.000733423091" lon="2.3438127245776">
+        <ele>775</ele>
+        <time>2025-09-19T10:34:01+00:00</time>
+        <magvar>0.54</magvar>
+        <name>Point #478</name>
+        <desc>{"spd":49.39,"crs":170,"alt":775,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.995913283943" lon="2.3450434394203">
+        <ele>752</ele>
+        <time>2025-09-19T10:34:12+00:00</time>
+        <magvar>0.58</magvar>
+        <name>Point #479</name>
+        <desc>{"spd":49.63,"crs":170,"alt":752,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="46.991055258594" lon="2.3463238589487">
+        <ele>727</ele>
+        <time>2025-09-19T10:34:23+00:00</time>
+        <magvar>0.62</magvar>
+        <name>Point #480</name>
+        <desc>{"spd":50.01,"crs":169,"alt":727,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.986232353418" lon="2.3476046975724">
+        <ele>706</ele>
+        <time>2025-09-19T10:34:34+00:00</time>
+        <magvar>0.65</magvar>
+        <name>Point #481</name>
+        <desc>{"spd":49.3,"crs":170,"alt":706,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.981426714963" lon="2.3488479014508">
+        <ele>683</ele>
+        <time>2025-09-19T10:34:45+00:00</time>
+        <magvar>0.69</magvar>
+        <name>Point #482</name>
+        <desc>{"spd":49.32,"crs":170,"alt":683,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.976634152277" lon="2.3499932885192">
+        <ele>658</ele>
+        <time>2025-09-19T10:34:56+00:00</time>
+        <magvar>0.73</magvar>
+        <name>Point #483</name>
+        <desc>{"spd":48.94,"crs":171,"alt":658,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.971916398077" lon="2.3511837702266">
+        <ele>640</ele>
+        <time>2025-09-19T10:35:07+00:00</time>
+        <magvar>0.76</magvar>
+        <name>Point #484</name>
+        <desc>{"spd":47.78,"crs":169,"alt":640,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.967322612225" lon="2.3524351045511">
+        <ele>628</ele>
+        <time>2025-09-19T10:35:18+00:00</time>
+        <magvar>0.78</magvar>
+        <name>Point #485</name>
+        <desc>{"spd":46.99,"crs":169,"alt":628,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.962814992337" lon="2.3536493070446">
+        <ele>613</ele>
+        <time>2025-09-19T10:35:29+00:00</time>
+        <magvar>0.81</magvar>
+        <name>Point #486</name>
+        <desc>{"spd":45.66,"crs":169,"alt":613,"ele":170}</desc>
+      </trkpt>
+      <trkpt lat="46.958007970869" lon="2.3550074268154">
+        <ele>601</ele>
+        <time>2025-09-19T10:35:41+00:00</time>
+        <magvar>0.83</magvar>
+        <name>Point #487</name>
+        <desc>{"spd":45.27,"crs":169,"alt":601,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.953202793418" lon="2.3563325218878">
+        <ele>590</ele>
+        <time>2025-09-19T10:35:52+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #488</name>
+        <desc>{"spd":45.24,"crs":170,"alt":590,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.94839057517" lon="2.3575595486931">
+        <ele>580</ele>
+        <time>2025-09-19T10:36:05+00:00</time>
+        <magvar>0.87</magvar>
+        <name>Point #489</name>
+        <desc>{"spd":45.12,"crs":171,"alt":580,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="46.943738786547" lon="2.3586291633568">
+        <ele>580</ele>
+        <time>2025-09-19T10:36:17+00:00</time>
+        <magvar>0.87</magvar>
+        <name>Point #490</name>
+        <desc>{"spd":42.65,"crs":171,"alt":580,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="46.938993497795" lon="2.359824255111">
+        <ele>586</ele>
+        <time>2025-09-19T10:36:30+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #491</name>
+        <desc>{"spd":40.29,"crs":170,"alt":586,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.93433416546" lon="2.3609789460919">
+        <ele>591</ele>
+        <time>2025-09-19T10:36:43+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #492</name>
+        <desc>{"spd":40.92,"crs":169,"alt":591,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="46.931401253722" lon="2.3617174755804">
+        <ele>593</ele>
+        <time>2025-09-19T10:36:51+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #493</name>
+        <desc>{"spd":41.45,"crs":175,"alt":593,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="46.929920087612" lon="2.3617999535076">
+        <ele>596</ele>
+        <time>2025-09-19T10:36:55+00:00</time>
+        <magvar>0.84</magvar>
+        <name>Point #494</name>
+        <desc>{"spd":40.89,"crs":181,"alt":596,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.925180247097" lon="2.3617978580318">
+        <ele>594</ele>
+        <time>2025-09-19T10:37:08+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #495</name>
+        <desc>{"spd":40.79,"crs":179,"alt":594,"ele":196}</desc>
+      </trkpt>
+      <trkpt lat="46.920393719382" lon="2.3623301088832">
+        <ele>593</ele>
+        <time>2025-09-19T10:37:21+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #496</name>
+        <desc>{"spd":41.47,"crs":174,"alt":593,"ele":198}</desc>
+      </trkpt>
+      <trkpt lat="46.91560769458" lon="2.363267792391">
+        <ele>597</ele>
+        <time>2025-09-19T10:37:34+00:00</time>
+        <magvar>0.84</magvar>
+        <name>Point #497</name>
+        <desc>{"spd":41.5,"crs":175,"alt":597,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.911074467978" lon="2.3640022147469">
+        <ele>588</ele>
+        <time>2025-09-19T10:37:46+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #498</name>
+        <desc>{"spd":43.26,"crs":173,"alt":588,"ele":182}</desc>
+      </trkpt>
+      <trkpt lat="46.906322599432" lon="2.3648902773879">
+        <ele>590</ele>
+        <time>2025-09-19T10:37:57+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #499</name>
+        <desc>{"spd":44.14,"crs":172,"alt":590,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.901724999814" lon="2.3660592176042">
+        <ele>595</ele>
+        <time>2025-09-19T10:38:10+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #500</name>
+        <desc>{"spd":43.33,"crs":170,"alt":595,"ele":184}</desc>
+      </trkpt>
+      <trkpt lat="46.897117341912" lon="2.3674613423668">
+        <ele>593</ele>
+        <time>2025-09-19T10:38:22+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #501</name>
+        <desc>{"spd":43.43,"crs":165,"alt":593,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.893719653643" lon="2.3686612956248">
+        <ele>593</ele>
+        <time>2025-09-19T10:38:31+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #502</name>
+        <desc>{"spd":43.11,"crs":171,"alt":593,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="46.889106505594" lon="2.3695688881002">
+        <ele>590</ele>
+        <time>2025-09-19T10:38:43+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #503</name>
+        <desc>{"spd":43.79,"crs":172,"alt":590,"ele":173}</desc>
+      </trkpt>
+      <trkpt lat="46.884405305653" lon="2.3705693520628">
+        <ele>592</ele>
+        <time>2025-09-19T10:38:55+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #504</name>
+        <desc>{"spd":43.95,"crs":172,"alt":592,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.879736124582" lon="2.3714919481449">
+        <ele>591</ele>
+        <time>2025-09-19T10:39:07+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #505</name>
+        <desc>{"spd":43.64,"crs":176,"alt":591,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.878561149395" lon="2.3715109750651">
+        <ele>593</ele>
+        <time>2025-09-19T10:39:10+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #506</name>
+        <desc>{"spd":43.46,"crs":182,"alt":593,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.877394011288" lon="2.371370745825">
+        <ele>592</ele>
+        <time>2025-09-19T10:39:13+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #507</name>
+        <desc>{"spd":43.44,"crs":188,"alt":592,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.876631383828" lon="2.3711532354377">
+        <ele>592</ele>
+        <time>2025-09-19T10:39:15+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #508</name>
+        <desc>{"spd":43.38,"crs":194,"alt":592,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.875890130221" lon="2.3708203062437">
+        <ele>592</ele>
+        <time>2025-09-19T10:39:17+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #509</name>
+        <desc>{"spd":43.38,"crs":200,"alt":592,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.874809786721" lon="2.3701530229322">
+        <ele>591</ele>
+        <time>2025-09-19T10:39:20+00:00</time>
+        <magvar>0.85</magvar>
+        <name>Point #510</name>
+        <desc>{"spd":43.78,"crs":206,"alt":591,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.871029506481" lon="2.3674079496436">
+        <ele>607</ele>
+        <time>2025-09-19T10:39:31+00:00</time>
+        <magvar>0.83</magvar>
+        <name>Point #511</name>
+        <desc>{"spd":39.99,"crs":199,"alt":607,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.870352877348" lon="2.3671384714566">
+        <ele>614</ele>
+        <time>2025-09-19T10:39:33+00:00</time>
+        <magvar>0.81</magvar>
+        <name>Point #512</name>
+        <desc>{"spd":38.92,"crs":192,"alt":614,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.86968090017" lon="2.3669782094679">
+        <ele>619</ele>
+        <time>2025-09-19T10:39:35+00:00</time>
+        <magvar>0.81</magvar>
+        <name>Point #513</name>
+        <desc>{"spd":37.9,"crs":186,"alt":619,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869012862488" lon="2.3669220507167">
+        <ele>623</ele>
+        <time>2025-09-19T10:39:37+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #514</name>
+        <desc>{"spd":36.89,"crs":180,"alt":623,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.86836259444" lon="2.3669681511841">
+        <ele>627</ele>
+        <time>2025-09-19T10:39:39+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #515</name>
+        <desc>{"spd":36.37,"crs":174,"alt":627,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.867711194835" lon="2.3671314306579">
+        <ele>628</ele>
+        <time>2025-09-19T10:39:41+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #516</name>
+        <desc>{"spd":37.24,"crs":167,"alt":628,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.867061639248" lon="2.3674234561644">
+        <ele>627</ele>
+        <time>2025-09-19T10:39:43+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #517</name>
+        <desc>{"spd":37.83,"crs":159,"alt":627,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.866428889378" lon="2.3678515199594">
+        <ele>625</ele>
+        <time>2025-09-19T10:39:45+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #518</name>
+        <desc>{"spd":39.16,"crs":151,"alt":625,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.865828954658" lon="2.3684035521023">
+        <ele>625</ele>
+        <time>2025-09-19T10:39:47+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #519</name>
+        <desc>{"spd":39.51,"crs":144,"alt":625,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.865279772363" lon="2.3690721765183">
+        <ele>626</ele>
+        <time>2025-09-19T10:39:49+00:00</time>
+        <magvar>0.79</magvar>
+        <name>Point #520</name>
+        <desc>{"spd":40.17,"crs":137,"alt":626,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.864783857061" lon="2.3698528669797">
+        <ele>625</ele>
+        <time>2025-09-19T10:39:51+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #521</name>
+        <desc>{"spd":40.41,"crs":130,"alt":625,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.864342382221" lon="2.3707263451092">
+        <ele>624</ele>
+        <time>2025-09-19T10:39:53+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #522</name>
+        <desc>{"spd":41.76,"crs":123,"alt":624,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.863963101103" lon="2.3716876655839">
+        <ele>623</ele>
+        <time>2025-09-19T10:39:54+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #523</name>
+        <desc>{"spd":42.28,"crs":117,"alt":623,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.863653515509" lon="2.3727250937395">
+        <ele>623</ele>
+        <time>2025-09-19T10:39:56+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #524</name>
+        <desc>{"spd":43.85,"crs":110,"alt":623,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.863416559107" lon="2.3738289065681">
+        <ele>623</ele>
+        <time>2025-09-19T10:39:58+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #525</name>
+        <desc>{"spd":44.22,"crs":105,"alt":623,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.863242676525" lon="2.3749818373494">
+        <ele>623</ele>
+        <time>2025-09-19T10:40:00+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #526</name>
+        <desc>{"spd":44.85,"crs":99,"alt":623,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.863148841119" lon="2.3761626798682">
+        <ele>623</ele>
+        <time>2025-09-19T10:40:02+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #527</name>
+        <desc>{"spd":45.78,"crs":93,"alt":623,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.863144314892" lon="2.377362130212">
+        <ele>624</ele>
+        <time>2025-09-19T10:40:04+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #528</name>
+        <desc>{"spd":45.89,"crs":88,"alt":624,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.863230229399" lon="2.378575159239">
+        <ele>622</ele>
+        <time>2025-09-19T10:40:06+00:00</time>
+        <magvar>0.8</magvar>
+        <name>Point #529</name>
+        <desc>{"spd":47.21,"crs":81,"alt":622,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.863408805846" lon="2.3797941394172">
+        <ele>619</ele>
+        <time>2025-09-19T10:40:09+00:00</time>
+        <magvar>0.81</magvar>
+        <name>Point #530</name>
+        <desc>{"spd":47.81,"crs":76,"alt":619,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="46.864599664739" lon="2.3852411191933">
+        <ele>607</ele>
+        <time>2025-09-19T10:40:18+00:00</time>
+        <magvar>0.83</magvar>
+        <name>Point #531</name>
+        <desc>{"spd":48.72,"crs":70,"alt":607,"ele":168}</desc>
+      </trkpt>
+      <trkpt lat="46.866199015683" lon="2.3919119406514">
+        <ele>593</ele>
+        <time>2025-09-19T10:40:29+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #532</name>
+        <desc>{"spd":48.6,"crs":70,"alt":593,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.867752769074" lon="2.39840959199">
+        <ele>590</ele>
+        <time>2025-09-19T10:40:40+00:00</time>
+        <magvar>0.86</magvar>
+        <name>Point #533</name>
+        <desc>{"spd":47.42,"crs":72,"alt":590,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.869068099229" lon="2.4049867875896">
+        <ele>582</ele>
+        <time>2025-09-19T10:40:51+00:00</time>
+        <magvar>0.88</magvar>
+        <name>Point #534</name>
+        <desc>{"spd":47.08,"crs":72,"alt":582,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.87053447128" lon="2.4108012300007">
+        <ele>573</ele>
+        <time>2025-09-19T10:41:01+00:00</time>
+        <magvar>0.9</magvar>
+        <name>Point #535</name>
+        <desc>{"spd":48.1,"crs":64,"alt":573,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.870959978594" lon="2.4119208008073">
+        <ele>572</ele>
+        <time>2025-09-19T10:41:03+00:00</time>
+        <magvar>0.9</magvar>
+        <name>Point #536</name>
+        <desc>{"spd":48.93,"crs":58,"alt":572,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.871728641025" lon="2.4134733807318">
+        <ele>574</ele>
+        <time>2025-09-19T10:41:06+00:00</time>
+        <magvar>0.89</magvar>
+        <name>Point #537</name>
+        <desc>{"spd":48.71,"crs":50,"alt":574,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.872631833001" lon="2.4148691352479">
+        <ele>574</ele>
+        <time>2025-09-19T10:41:09+00:00</time>
+        <magvar>0.89</magvar>
+        <name>Point #538</name>
+        <desc>{"spd":48.88,"crs":43,"alt":574,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.873651198155" lon="2.4161291867517">
+        <ele>570</ele>
+        <time>2025-09-19T10:41:12+00:00</time>
+        <magvar>0.9</magvar>
+        <name>Point #539</name>
+        <desc>{"spd":49.66,"crs":38,"alt":570,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.87513538175" lon="2.4176090955757">
+        <ele>564</ele>
+        <time>2025-09-19T10:41:16+00:00</time>
+        <magvar>0.91</magvar>
+        <name>Point #540</name>
+        <desc>{"spd":50.2,"crs":31,"alt":564,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.877525649077" lon="2.4194853007816">
+        <ele>556</ele>
+        <time>2025-09-19T10:41:22+00:00</time>
+        <magvar>0.93</magvar>
+        <name>Point #541</name>
+        <desc>{"spd":50.25,"crs":25,"alt":556,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.879604025788" lon="2.4207487050466">
+        <ele>546</ele>
+        <time>2025-09-19T10:41:27+00:00</time>
+        <magvar>0.95</magvar>
+        <name>Point #542</name>
+        <desc>{"spd":50.17,"crs":20,"alt":546,"ele":182}</desc>
+      </trkpt>
+      <trkpt lat="46.881333589597" lon="2.4215122964256">
+        <ele>534</ele>
+        <time>2025-09-19T10:41:31+00:00</time>
+        <magvar>0.97</magvar>
+        <name>Point #543</name>
+        <desc>{"spd":50.17,"crs":14,"alt":534,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.883104685738" lon="2.4220615625404">
+        <ele>524</ele>
+        <time>2025-09-19T10:41:35+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #544</name>
+        <desc>{"spd":50.57,"crs":9,"alt":524,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.885363105728" lon="2.4224109202646">
+        <ele>516</ele>
+        <time>2025-09-19T10:41:40+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #545</name>
+        <desc>{"spd":50.31,"crs":4,"alt":516,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.888497225053" lon="2.4225376546405">
+        <ele>505</ele>
+        <time>2025-09-19T10:41:47+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #546</name>
+        <desc>{"spd":49.41,"crs":359,"alt":505,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.891571832864" lon="2.422200618314">
+        <ele>501</ele>
+        <time>2025-09-19T10:41:54+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #547</name>
+        <desc>{"spd":48.4,"crs":354,"alt":501,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.894120015248" lon="2.421640288087">
+        <ele>495</ele>
+        <time>2025-09-19T10:41:59+00:00</time>
+        <magvar>1.04</magvar>
+        <name>Point #548</name>
+        <desc>{"spd":47.73,"crs":348,"alt":495,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.897474620535" lon="2.4204105790727">
+        <ele>482</ele>
+        <time>2025-09-19T10:42:08+00:00</time>
+        <magvar>1.06</magvar>
+        <name>Point #549</name>
+        <desc>{"spd":48.59,"crs":342,"alt":482,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.898284982934" lon="2.4199441261612">
+        <ele>477</ele>
+        <time>2025-09-19T10:42:10+00:00</time>
+        <magvar>1.07</magvar>
+        <name>Point #550</name>
+        <desc>{"spd":48.7,"crs":335,"alt":477,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.899052974812" lon="2.4193401262187">
+        <ele>472</ele>
+        <time>2025-09-19T10:42:12+00:00</time>
+        <magvar>1.08</magvar>
+        <name>Point #551</name>
+        <desc>{"spd":48.72,"crs":328,"alt":472,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.899763257286" lon="2.4186029378347">
+        <ele>468</ele>
+        <time>2025-09-19T10:42:14+00:00</time>
+        <magvar>1.08</magvar>
+        <name>Point #552</name>
+        <desc>{"spd":48.65,"crs":321,"alt":468,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.900400491475" lon="2.4177386797987">
+        <ele>463</ele>
+        <time>2025-09-19T10:42:16+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #553</name>
+        <desc>{"spd":48.46,"crs":314,"alt":463,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.900957971855" lon="2.4167761858575">
+        <ele>460</ele>
+        <time>2025-09-19T10:42:18+00:00</time>
+        <magvar>1.1</magvar>
+        <name>Point #554</name>
+        <desc>{"spd":48.33,"crs":307,"alt":460,"ele":177}</desc>
+      </trkpt>
+      <trkpt lat="46.901429453908" lon="2.4157421104632">
+        <ele>460</ele>
+        <time>2025-09-19T10:42:20+00:00</time>
+        <magvar>1.1</magvar>
+        <name>Point #555</name>
+        <desc>{"spd":47.2,"crs":301,"alt":460,"ele":177}</desc>
+      </trkpt>
+      <trkpt lat="46.901819882958" lon="2.4146610125922">
+        <ele>461</ele>
+        <time>2025-09-19T10:42:22+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #556</name>
+        <desc>{"spd":46.76,"crs":295,"alt":461,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.902272882915" lon="2.412987649443">
+        <ele>463</ele>
+        <time>2025-09-19T10:42:25+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #557</name>
+        <desc>{"spd":45.46,"crs":288,"alt":463,"ele":177}</desc>
+      </trkpt>
+      <trkpt lat="46.902485531798" lon="2.4118518177442">
+        <ele>462</ele>
+        <time>2025-09-19T10:42:27+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #558</name>
+        <desc>{"spd":44.92,"crs":282,"alt":462,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.902597597844" lon="2.4106792733096">
+        <ele>458</ele>
+        <time>2025-09-19T10:42:29+00:00</time>
+        <magvar>1.1</magvar>
+        <name>Point #559</name>
+        <desc>{"spd":44.99,"crs":275,"alt":458,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.902625048577" lon="2.4094996880762">
+        <ele>453</ele>
+        <time>2025-09-19T10:42:31+00:00</time>
+        <magvar>1.11</magvar>
+        <name>Point #560</name>
+        <desc>{"spd":45.08,"crs":269,"alt":453,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.902565243698" lon="2.4083161633484">
+        <ele>449</ele>
+        <time>2025-09-19T10:42:33+00:00</time>
+        <magvar>1.11</magvar>
+        <name>Point #561</name>
+        <desc>{"spd":45.46,"crs":263,"alt":449,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.901868246539" lon="2.4018087051831">
+        <ele>442</ele>
+        <time>2025-09-19T10:42:44+00:00</time>
+        <magvar>1.12</magvar>
+        <name>Point #562</name>
+        <desc>{"spd":43.79,"crs":260,"alt":442,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.90102330879" lon="2.3949166853003">
+        <ele>452</ele>
+        <time>2025-09-19T10:42:57+00:00</time>
+        <magvar>1.1</magvar>
+        <name>Point #563</name>
+        <desc>{"spd":40,"crs":260,"alt":452,"ele":182}</desc>
+      </trkpt>
+      <trkpt lat="46.900224387689" lon="2.3884040303551">
+        <ele>465</ele>
+        <time>2025-09-19T10:43:10+00:00</time>
+        <magvar>1.08</magvar>
+        <name>Point #564</name>
+        <desc>{"spd":37.78,"crs":258,"alt":465,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.899250703907" lon="2.3815841786586">
+        <ele>468</ele>
+        <time>2025-09-19T10:43:24+00:00</time>
+        <magvar>1.07</magvar>
+        <name>Point #565</name>
+        <desc>{"spd":39.1,"crs":259,"alt":468,"ele":175}</desc>
+      </trkpt>
+      <trkpt lat="46.898619504689" lon="2.3746872972719">
+        <ele>475</ele>
+        <time>2025-09-19T10:43:37+00:00</time>
+        <magvar>1.06</magvar>
+        <name>Point #566</name>
+        <desc>{"spd":41.8,"crs":265,"alt":475,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.898150411478" lon="2.3677717242412">
+        <ele>488</ele>
+        <time>2025-09-19T10:43:50+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #567</name>
+        <desc>{"spd":39.41,"crs":264,"alt":488,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.897689406804" lon="2.3635991290234">
+        <ele>500</ele>
+        <time>2025-09-19T10:43:58+00:00</time>
+        <magvar>1.01</magvar>
+        <name>Point #568</name>
+        <desc>{"spd":40.85,"crs":258,"alt":500,"ele":178}</desc>
+      </trkpt>
+      <trkpt lat="46.896594227335" lon="2.357271295043">
+        <ele>494</ele>
+        <time>2025-09-19T10:44:10+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #569</name>
+        <desc>{"spd":44.49,"crs":253,"alt":494,"ele":174}</desc>
+      </trkpt>
+      <trkpt lat="46.895151073157" lon="2.350632408636">
+        <ele>502</ele>
+        <time>2025-09-19T10:44:22+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #570</name>
+        <desc>{"spd":43.06,"crs":254,"alt":502,"ele":181}</desc>
+      </trkpt>
+      <trkpt lat="46.894902130633" lon="2.3490037210308">
+        <ele>503</ele>
+        <time>2025-09-19T10:44:25+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #571</name>
+        <desc>{"spd":42.34,"crs":260,"alt":503,"ele":180}</desc>
+      </trkpt>
+      <trkpt lat="46.894267201467" lon="2.3423639964334">
+        <ele>522</ele>
+        <time>2025-09-19T10:44:38+00:00</time>
+        <magvar>0.97</magvar>
+        <name>Point #572</name>
+        <desc>{"spd":36.13,"crs":264,"alt":522,"ele":171}</desc>
+      </trkpt>
+      <trkpt lat="46.893682060807" lon="2.335531236606">
+        <ele>519</ele>
+        <time>2025-09-19T10:44:54+00:00</time>
+        <magvar>0.97</magvar>
+        <name>Point #573</name>
+        <desc>{"spd":32.05,"crs":264,"alt":519,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.893463125496" lon="2.3335574660472">
+        <ele>516</ele>
+        <time>2025-09-19T10:44:59+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #574</name>
+        <desc>{"spd":29.83,"crs":257,"alt":516,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.893303575969" lon="2.332803681495">
+        <ele>511</ele>
+        <time>2025-09-19T10:45:01+00:00</time>
+        <magvar>0.98</magvar>
+        <name>Point #575</name>
+        <desc>{"spd":29.93,"crs":250,"alt":511,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.892979154407" lon="2.3317190632246">
+        <ele>504</ele>
+        <time>2025-09-19T10:45:04+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #576</name>
+        <desc>{"spd":30.17,"crs":242,"alt":504,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.892840224362" lon="2.3313902411632">
+        <ele>502</ele>
+        <time>2025-09-19T10:45:05+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #577</name>
+        <desc>{"spd":29.75,"crs":236,"alt":502,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.892683859958" lon="2.3310874030016">
+        <ele>500</ele>
+        <time>2025-09-19T10:45:06+00:00</time>
+        <magvar>1</magvar>
+        <name>Point #578</name>
+        <desc>{"spd":29.24,"crs":230,"alt":500,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.89250968401" lon="2.3308132309488">
+        <ele>497</ele>
+        <time>2025-09-19T10:45:07+00:00</time>
+        <magvar>1.01</magvar>
+        <name>Point #579</name>
+        <desc>{"spd":28.3,"crs":224,"alt":497,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.892124200283" lon="2.3303464427612">
+        <ele>491</ele>
+        <time>2025-09-19T10:45:09+00:00</time>
+        <magvar>1.02</magvar>
+        <name>Point #580</name>
+        <desc>{"spd":27.98,"crs":216,"alt":491,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="46.891697687141" lon="2.3299666587285">
+        <ele>485</ele>
+        <time>2025-09-19T10:45:11+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #581</name>
+        <desc>{"spd":27.87,"crs":208,"alt":485,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="46.891462532847" lon="2.3298296984307">
+        <ele>483</ele>
+        <time>2025-09-19T10:45:12+00:00</time>
+        <magvar>1.03</magvar>
+        <name>Point #582</name>
+        <desc>{"spd":28.01,"crs":200,"alt":483,"ele":156}</desc>
+      </trkpt>
+      <trkpt lat="46.889276029586" lon="2.328794533389">
+        <ele>463</ele>
+        <time>2025-09-19T10:45:21+00:00</time>
+        <magvar>1.07</magvar>
+        <name>Point #583</name>
+        <desc>{"spd":28.13,"crs":195,"alt":463,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="46.887816740244" lon="2.3283569142244">
+        <ele>449</ele>
+        <time>2025-09-19T10:45:27+00:00</time>
+        <magvar>1.09</magvar>
+        <name>Point #584</name>
+        <desc>{"spd":27.93,"crs":189,"alt":449,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.884597460783" lon="2.3277119267754">
+        <ele>418</ele>
+        <time>2025-09-19T10:45:40+00:00</time>
+        <magvar>1.15</magvar>
+        <name>Point #585</name>
+        <desc>{"spd":27.61,"crs":186,"alt":418,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.882648542567" lon="2.3275064025096">
+        <ele>397</ele>
+        <time>2025-09-19T10:45:48+00:00</time>
+        <magvar>1.19</magvar>
+        <name>Point #586</name>
+        <desc>{"spd":27.25,"crs":180,"alt":397,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.88012579926" lon="2.3275520000628">
+        <ele>366</ele>
+        <time>2025-09-19T10:45:58+00:00</time>
+        <magvar>1.25</magvar>
+        <name>Point #587</name>
+        <desc>{"spd":28.32,"crs":183,"alt":366,"ele":150}</desc>
+      </trkpt>
+      <trkpt lat="46.875510765283" lon="2.3271643370412">
+        <ele>338</ele>
+        <time>2025-09-19T10:46:17+00:00</time>
+        <magvar>1.3</magvar>
+        <name>Point #588</name>
+        <desc>{"spd":25.9,"crs":179,"alt":338,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="46.8734421954" lon="2.3273681011073">
+        <ele>324</ele>
+        <time>2025-09-19T10:46:26+00:00</time>
+        <magvar>1.32</magvar>
+        <name>Point #589</name>
+        <desc>{"spd":26.14,"crs":172,"alt":324,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="46.872478318444" lon="2.327650235968">
+        <ele>320</ele>
+        <time>2025-09-19T10:46:30+00:00</time>
+        <magvar>1.33</magvar>
+        <name>Point #590</name>
+        <desc>{"spd":28.04,"crs":166,"alt":320,"ele":160}</desc>
+      </trkpt>
+      <trkpt lat="46.870500063567" lon="2.3284010868541">
+        <ele>323</ele>
+        <time>2025-09-19T10:46:38+00:00</time>
+        <magvar>1.33</magvar>
+        <name>Point #591</name>
+        <desc>{"spd":28.23,"crs":158,"alt":323,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="46.870062444403" lon="2.3287428170464">
+        <ele>321</ele>
+        <time>2025-09-19T10:46:40+00:00</time>
+        <magvar>1.33</magvar>
+        <name>Point #592</name>
+        <desc>{"spd":27.91,"crs":146,"alt":321,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="46.869867648973" lon="2.3289628420047">
+        <ele>320</ele>
+        <time>2025-09-19T10:46:41+00:00</time>
+        <magvar>1.33</magvar>
+        <name>Point #593</name>
+        <desc>{"spd":27.58,"crs":140,"alt":320,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="46.869699382267" lon="2.3292119521669">
+        <ele>319</ele>
+        <time>2025-09-19T10:46:42+00:00</time>
+        <magvar>1.33</magvar>
+        <name>Point #594</name>
+        <desc>{"spd":26.99,"crs":133,"alt":319,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="46.869389293759" lon="2.3297543451212">
+        <ele>316</ele>
+        <time>2025-09-19T10:46:44+00:00</time>
+        <magvar>1.34</magvar>
+        <name>Point #595</name>
+        <desc>{"spd":26.99,"crs":126,"alt":316,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="46.869118809744" lon="2.3303535673789">
+        <ele>312</ele>
+        <time>2025-09-19T10:46:46+00:00</time>
+        <magvar>1.35</magvar>
+        <name>Point #596</name>
+        <desc>{"spd":27.33,"crs":120,"alt":312,"ele":145}</desc>
+      </trkpt>
+      <trkpt lat="46.868664845868" lon="2.3316723760239">
+        <ele>309</ele>
+        <time>2025-09-19T10:46:50+00:00</time>
+        <magvar>1.35</magvar>
+        <name>Point #597</name>
+        <desc>{"spd":28.86,"crs":113,"alt":309,"ele":148}</desc>
+      </trkpt>
+      <trkpt lat="46.868501566394" lon="2.3324039485327">
+        <ele>308</ele>
+        <time>2025-09-19T10:46:52+00:00</time>
+        <magvar>1.35</magvar>
+        <name>Point #598</name>
+        <desc>{"spd":29.2,"crs":103,"alt":308,"ele":152}</desc>
+      </trkpt>
+      <trkpt lat="46.86828380455" lon="2.3343441076598">
+        <ele>304</ele>
+        <time>2025-09-19T10:46:57+00:00</time>
+        <magvar>1.36</magvar>
+        <name>Point #599</name>
+        <desc>{"spd":29.96,"crs":95,"alt":304,"ele":161}</desc>
+      </trkpt>
+      <trkpt lat="46.868256856731" lon="2.3355223517887">
+        <ele>301</ele>
+        <time>2025-09-19T10:47:00+00:00</time>
+        <magvar>1.37</magvar>
+        <name>Point #600</name>
+        <desc>{"spd":30.14,"crs":89,"alt":301,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.868451358794" lon="2.3422638326905">
+        <ele>276</ele>
+        <time>2025-09-19T10:47:17+00:00</time>
+        <magvar>1.42</magvar>
+        <name>Point #601</name>
+        <desc>{"spd":29.44,"crs":86,"alt":276,"ele":166}</desc>
+      </trkpt>
+      <trkpt lat="46.86888885223" lon="2.3489405214808">
+        <ele>249</ele>
+        <time>2025-09-19T10:47:35+00:00</time>
+        <magvar>1.47</magvar>
+        <name>Point #602</name>
+        <desc>{"spd":27.66,"crs":87,"alt":249,"ele":167}</desc>
+      </trkpt>
+      <trkpt lat="46.869142153344" lon="2.3555694334231">
+        <ele>218</ele>
+        <time>2025-09-19T10:47:53+00:00</time>
+        <magvar>1.53</magvar>
+        <name>Point #603</name>
+        <desc>{"spd":28.19,"crs":84,"alt":218,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869556219361" lon="2.3622964136324">
+        <ele>198</ele>
+        <time>2025-09-19T10:48:11+00:00</time>
+        <magvar>1.58</magvar>
+        <name>Point #604</name>
+        <desc>{"spd":28.37,"crs":82,"alt":198,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869772891558" lon="2.3652008269004">
+        <ele>184</ele>
+        <time>2025-09-19T10:48:19+00:00</time>
+        <magvar>1.6</magvar>
+        <name>Point #605</name>
+        <desc>{"spd":26.96,"crs":88,"alt":184,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.870088176845" lon="2.371952198448">
+        <ele>169</ele>
+        <time>2025-09-19T10:48:39+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #606</name>
+        <desc>{"spd":22.2,"crs":84,"alt":169,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.870260131589" lon="2.374954512345">
+        <ele>171</ele>
+        <time>2025-09-19T10:48:54+00:00</time>
+        <magvar>1.63</magvar>
+        <name>Point #607</name>
+        <desc>{"spd":9.16,"crs":90,"alt":171,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.870247810191" lon="2.3752705939136">
+        <ele>171</ele>
+        <time>2025-09-19T10:48:57+00:00</time>
+        <magvar>1.63</magvar>
+        <name>Point #608</name>
+        <desc>{"spd":7.91,"crs":96,"alt":171,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.870168391659" lon="2.3756936285667">
+        <ele>172</ele>
+        <time>2025-09-19T10:49:03+00:00</time>
+        <magvar>1.63</magvar>
+        <name>Point #609</name>
+        <desc>{"spd":5.41,"crs":124,"alt":172,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869903900704" lon="2.3757727537326">
+        <ele>170</ele>
+        <time>2025-09-19T10:49:13+00:00</time>
+        <magvar>1.63</magvar>
+        <name>Point #610</name>
+        <desc>{"spd":3.31,"crs":246,"alt":170,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869868864349" lon="2.3753285966836">
+        <ele>170</ele>
+        <time>2025-09-19T10:49:21+00:00</time>
+        <magvar>1.63</magvar>
+        <name>Point #611</name>
+        <desc>{"spd":5.44,"crs":261,"alt":170,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869836510203" lon="2.3749292828165">
+        <ele>169</ele>
+        <time>2025-09-19T10:49:26+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #612</name>
+        <desc>{"spd":6.59,"crs":262,"alt":169,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869808556556" lon="2.374462829905">
+        <ele>169</ele>
+        <time>2025-09-19T10:49:31+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #613</name>
+        <desc>{"spd":7.28,"crs":267,"alt":169,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869793175763" lon="2.3740323353581">
+        <ele>169</ele>
+        <time>2025-09-19T10:49:36+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #614</name>
+        <desc>{"spd":6.11,"crs":267,"alt":169,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869779387533" lon="2.373627740892">
+        <ele>168</ele>
+        <time>2025-09-19T10:49:42+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #615</name>
+        <desc>{"spd":4.65,"crs":265,"alt":168,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869658604308" lon="2.373270839455">
+        <ele>167</ele>
+        <time>2025-09-19T10:49:50+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #616</name>
+        <desc>{"spd":3.67,"crs":244,"alt":167,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869583879641" lon="2.3728885408513">
+        <ele>167</ele>
+        <time>2025-09-19T10:50:00+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #617</name>
+        <desc>{"spd":3.5,"crs":264,"alt":167,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869551902681" lon="2.3724370077274">
+        <ele>166</ele>
+        <time>2025-09-19T10:50:08+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #618</name>
+        <desc>{"spd":4.68,"crs":265,"alt":166,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869529229632" lon="2.3720026575051">
+        <ele>166</ele>
+        <time>2025-09-19T10:50:15+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #619</name>
+        <desc>{"spd":4.89,"crs":266,"alt":166,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.869499892971" lon="2.3715859930984">
+        <ele>166</ele>
+        <time>2025-09-19T10:50:21+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #620</name>
+        <desc>{"spd":5.48,"crs":267,"alt":166,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.869478938213" lon="2.371188439431">
+        <ele>167</ele>
+        <time>2025-09-19T10:50:26+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #621</name>
+        <desc>{"spd":4.79,"crs":265,"alt":167,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.869452535218" lon="2.3707459587626">
+        <ele>167</ele>
+        <time>2025-09-19T10:50:34+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #622</name>
+        <desc>{"spd":3.83,"crs":264,"alt":167,"ele":164}</desc>
+      </trkpt>
+      <trkpt lat="46.869272952943" lon="2.3704310506604">
+        <ele>166</ele>
+        <time>2025-09-19T10:50:48+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #623</name>
+        <desc>{"spd":2.46,"crs":177,"alt":166,"ele":163}</desc>
+      </trkpt>
+      <trkpt lat="46.869001756466" lon="2.3705046437703">
+        <ele>165</ele>
+        <time>2025-09-19T10:51:02+00:00</time>
+        <magvar>1.64</magvar>
+        <name>Point #624</name>
+        <desc>{"spd":1.87,"crs":151,"alt":165,"ele":163}</desc>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
